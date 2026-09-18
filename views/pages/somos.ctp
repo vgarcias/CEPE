@@ -1,0 +1,11 @@
+<h1>Qui&eacute;nes somos</h1>
+<p>Nos orgullese ser parte de la sociedad emprendedora.  Por ello, trabajamos con el f&iacute;n de contribuir en satisfacer la necesidad de informaci&oacute;n.  En &eacute;ste caso, dar a conocer al p&uacute;blico en general sobre Proveedores de Educaci&oacute;n en todos los niveles y tem&aacute;ticas existentes, disponibles en su localidad.</p> 
+ 
+<p>Nuestro grupo de trabajo cuentas con experiencia profesional y pr&aacute;ctica en &aacute;reas de la comunicaci&oacute;n, ventas, administraci&oacute;n de negocios y de educaci&oacute;n (desarrollo, administrativo y docencia).  Llevamos m&aacute;s de 25 a&ntilde;os cultivando nuestra experiencia.</p> 
+<p>La <strong>Misi&oacute;n-Visi&oacute;n</strong> de COMUNIDAD EDUCADORA PROVEEDORA DE &Eacute;XITO es ser identificados como el medio gr&aacute;fico y  p&aacute;gina web m&aacute;s &uacute;til conocido por la sociedad en cada localidad que cuente con los servicios de formaci&oacute;n, en nuestro pa&iacute;s, M&eacute;xico. Dando a conocer a los usuarios de todas las alternativas en educaci&oacute;n cerca de ellos.<br> 
+    <br> 
+  Haremos que los Proveedores de Educaci&oacute;n y sus Usuarios cuenten con un activo, econ&oacute;mico y constante canal de comunicaci&oacute;n, de f&aacute;cil adquisi&oacute;n y acceso para toda persona.  Y, que &eacute;ste canal de comunicaci&oacute;n reporte los beneficios deseados por medio de la promoci&oacute;n, b&uacute;squeda, consulta, comparaci&oacute;n y vinculaci&oacute;n.</p> 
+<p>Sabemos que los alcances son muchos -ya los imaginamos. Por lo que cada d&iacute;a estaremos trabajando para alcanzar el &Eacute;XITO... PARA TODOS.</p> 
+<p>PROMOVEMOS EL COMPROMISO DEL APRENDIZAJE DE POR VIDA.  APOYANDO A INSTITUCIONES DE LA EDUCACI&Oacute;N, EN SU MISI&Oacute;N DE EDUCAR A J&Oacute;VENES Y ADULTOS. AL COMUNICAR LA VARIEDAD DE OPORTUNIDADES EN BASE A LA ECUCACI&Oacute;N Y SERVICIOS DE APOYO, QUE MERECE CADA MIEMBRO DE NUESTRA SOCIEDAD PARA ALCANZAR SU M&Aacute;XIMO POTENCIAL PARA EL &Eacute;XITO.</p> 
+<p align="center">Somos gente como Usted, <i><strong>con valores</strong>.</i><br> 
+  Con el presente en una mano... La otra para ayudarlo.</p> 

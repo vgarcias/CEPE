@@ -1,0 +1,2813 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: CEPE\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: Victor Garcia <vgarcias@gmail.com>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# LANGUAGE translation of CakePHP Application
+# Copyright YEAR NAME <EMAIL@ADDRESS>
+#
+#: \controllers\anuncio_tipos_controller.php:13;33;13;33;13;33
+#: \controllers\anuncio_tipos_controller.php:13;33
+msgid "Invalid anuncio tipo"
+msgstr ""
+
+#: \controllers\anuncio_tipos_controller.php:23;38;23;38;23;38
+#: \controllers\anuncio_tipos_controller.php:23;38
+msgid "The anuncio tipo has been saved"
+msgstr ""
+
+#: \controllers\anuncio_tipos_controller.php:26;41;26;41;26;41
+#: \controllers\anuncio_tipos_controller.php:26;41
+msgid "The anuncio tipo could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\anuncio_tipos_controller.php:51;51;51
+#: \controllers\anuncio_tipos_controller.php:51
+msgid "Invalid id for anuncio tipo"
+msgstr ""
+
+#: \controllers\anuncio_tipos_controller.php:55;55;55
+#: \controllers\anuncio_tipos_controller.php:55
+msgid "Anuncio tipo deleted"
+msgstr ""
+
+#: \controllers\anuncio_tipos_controller.php:58;58;58
+#: \controllers\anuncio_tipos_controller.php:58
+msgid "Anuncio tipo was not deleted"
+msgstr ""
+
+#: \controllers\anuncios_controller.php:18;41;18;41;18;41
+#: \controllers\anuncios_controller.php:18;41
+msgid "Invalid anuncio"
+msgstr ""
+
+#: \controllers\anuncios_controller.php:28;46;28;46;28;46
+#: \controllers\anuncios_controller.php:28;46
+msgid "The anuncio has been saved"
+msgstr ""
+
+#: \controllers\anuncios_controller.php:31;49;31;49;31;49
+#: \controllers\anuncios_controller.php:31;49
+msgid "The anuncio could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\anuncios_controller.php:62;62;62
+#: \controllers\anuncios_controller.php:62
+msgid "Invalid id for anuncio"
+msgstr ""
+
+#: \controllers\anuncios_controller.php:66;66;66
+#: \controllers\anuncios_controller.php:66
+msgid "Anuncio deleted"
+msgstr ""
+
+#: \controllers\anuncios_controller.php:69;69;69
+#: \controllers\anuncios_controller.php:69
+msgid "Anuncio was not deleted"
+msgstr ""
+
+#: \controllers\banners_controller.php:13;33;68;88;13;33;68;88;13;33;68;88
+#: \controllers\banners_controller.php:13;33;68;88
+msgid "Invalid banner"
+msgstr ""
+
+#: \controllers\banners_controller.php:23;38;78;93;23;38;78;93;23;38;78;93
+#: \controllers\banners_controller.php:23;38;78;93
+msgid "The banner has been saved"
+msgstr ""
+
+#: \controllers\banners_controller.php:26;41;81;96;26;41;81;96;26;41;81;96
+#: \controllers\banners_controller.php:26;41;81;96
+msgid "The banner could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\banners_controller.php:51;106;51;106;51;106
+#: \controllers\banners_controller.php:51;106
+msgid "Invalid id for banner"
+msgstr ""
+
+#: \controllers\banners_controller.php:55;110;55;110;55;110
+#: \controllers\banners_controller.php:55;110
+msgid "Banner deleted"
+msgstr ""
+
+#: \controllers\banners_controller.php:58;113;58;113;58;113
+#: \controllers\banners_controller.php:58;113
+msgid "Banner was not deleted"
+msgstr ""
+
+#: \controllers\categorias_controller.php:13;29;51;13;29;51;13;29;51
+#: \controllers\categorias_controller.php:13;29;51
+msgid "Invalid categoria"
+msgstr ""
+
+#: \controllers\categorias_controller.php:39;56;39;56;39;56
+#: \controllers\categorias_controller.php:39;56
+msgid "The categoria has been saved"
+msgstr ""
+
+#: \controllers\categorias_controller.php:42;59;42;59;42;59
+#: \controllers\categorias_controller.php:42;59
+msgid "The categoria could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\categorias_controller.php:69;69;69
+#: \controllers\categorias_controller.php:69
+msgid "Invalid id for categoria"
+msgstr ""
+
+#: \controllers\categorias_controller.php:73;73;73
+#: \controllers\categorias_controller.php:73
+msgid "Categoria deleted"
+msgstr ""
+
+#: \controllers\categorias_controller.php:76;76;76
+#: \controllers\categorias_controller.php:76
+msgid "Categoria was not deleted"
+msgstr ""
+
+#: \controllers\ciudades_controller.php:15;37;15;37;15;37
+#: \controllers\ciudades_controller.php:15;37
+msgid "Invalid ciudad"
+msgstr ""
+
+#: \controllers\ciudades_controller.php:25;42;25;42;25;42
+#: \controllers\ciudades_controller.php:25;42
+msgid "The ciudad has been saved"
+msgstr ""
+
+#: \controllers\ciudades_controller.php:28;45;28;45;28;45
+#: \controllers\ciudades_controller.php:28;45
+msgid "The ciudad could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\ciudades_controller.php:57;57;57
+#: \controllers\ciudades_controller.php:57
+msgid "Invalid id for ciudad"
+msgstr ""
+
+#: \controllers\ciudades_controller.php:61;61;61
+#: \controllers\ciudades_controller.php:61
+msgid "Ciudad deleted"
+msgstr ""
+
+#: \controllers\ciudades_controller.php:64;64;64
+#: \controllers\ciudades_controller.php:64
+msgid "Ciudad was not deleted"
+msgstr ""
+
+#: \controllers\clasificados_controller.php:18;41;79;102;18;41;79;102;18;41;79;102
+#: \controllers\clasificados_controller.php:18;41;79;102
+msgid "Invalid clasificado"
+msgstr ""
+
+#: \controllers\clasificados_controller.php:28;46;89;107;28;46;89;107;28;46;89;107
+#: \controllers\clasificados_controller.php:28;46;89;107
+msgid "The clasificado has been saved"
+msgstr ""
+
+#: \controllers\clasificados_controller.php:31;49;92;110;31;49;92;110;31;49;92;110
+#: \controllers\clasificados_controller.php:31;49;92;110
+msgid "The clasificado could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\clasificados_controller.php:62;123;62;123;62;123
+#: \controllers\clasificados_controller.php:62;123
+msgid "Invalid id for clasificado"
+msgstr ""
+
+#: \controllers\clasificados_controller.php:66;127;66;127;66;127
+#: \controllers\clasificados_controller.php:66;127
+msgid "Clasificado deleted"
+msgstr ""
+
+#: \controllers\clasificados_controller.php:69;130;69;130;69;130
+#: \controllers\clasificados_controller.php:69;130
+msgid "Clasificado was not deleted"
+msgstr ""
+
+#: \controllers\cursos_controller.php:22;46;90;114;22;46;90;114;22;46;90;114
+#: \controllers\cursos_controller.php:22;46;90;114
+msgid "Invalid curso"
+msgstr ""
+
+#: \controllers\cursos_controller.php:32;51;100;119;32;51;100;119;32;51;100;119
+#: \controllers\cursos_controller.php:32;51;100;119
+msgid "The curso has been saved"
+msgstr ""
+
+#: \controllers\cursos_controller.php:35;54;103;122;35;54;103;122;35;54;103;122
+#: \controllers\cursos_controller.php:35;54;103;122
+msgid "The curso could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\cursos_controller.php:68;136;68;136;68;136
+#: \controllers\cursos_controller.php:68;136
+msgid "Invalid id for curso"
+msgstr ""
+
+#: \controllers\cursos_controller.php:72;140;72;140;72;140
+#: \controllers\cursos_controller.php:72;140
+msgid "Curso deleted"
+msgstr ""
+
+#: \controllers\cursos_controller.php:75;143;75;143;75;143
+#: \controllers\cursos_controller.php:75;143
+msgid "Curso was not deleted"
+msgstr ""
+
+#: \controllers\estados_controller.php:15;37;15;37;15;37
+#: \controllers\estados_controller.php:15;37
+msgid "Invalid estado"
+msgstr ""
+
+#: \controllers\estados_controller.php:25;42;25;42;25;42
+#: \controllers\estados_controller.php:25;42
+msgid "The estado has been saved"
+msgstr ""
+
+#: \controllers\estados_controller.php:28;45;28;45;28;45
+#: \controllers\estados_controller.php:28;45
+msgid "The estado could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\estados_controller.php:57;57;57
+#: \controllers\estados_controller.php:57
+msgid "Invalid id for estado"
+msgstr ""
+
+#: \controllers\estados_controller.php:61;61;61
+#: \controllers\estados_controller.php:61
+msgid "Estado deleted"
+msgstr ""
+
+#: \controllers\estados_controller.php:64;64;64
+#: \controllers\estados_controller.php:64
+msgid "Estado was not deleted"
+msgstr ""
+
+#: \controllers\eventos_controller.php:19;44;19;44;19;44
+#: \controllers\eventos_controller.php:19;44
+msgid "Invalid evento"
+msgstr ""
+
+#: \controllers\eventos_controller.php:29;49;29;49;29;49
+#: \controllers\eventos_controller.php:29;49
+msgid "The evento has been saved"
+msgstr ""
+
+#: \controllers\eventos_controller.php:32;52;32;52;32;52
+#: \controllers\eventos_controller.php:32;52
+msgid "The evento could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\eventos_controller.php:67;67;67
+#: \controllers\eventos_controller.php:67
+msgid "Invalid id for evento"
+msgstr ""
+
+#: \controllers\eventos_controller.php:71;71;71
+#: \controllers\eventos_controller.php:71
+msgid "Evento deleted"
+msgstr ""
+
+#: \controllers\eventos_controller.php:74;74;74
+#: \controllers\eventos_controller.php:74
+msgid "Evento was not deleted"
+msgstr ""
+
+#: \controllers\paises_controller.php:13;33;13;33;13;33
+#: \controllers\paises_controller.php:13;33
+msgid "Invalid pais"
+msgstr ""
+
+#: \controllers\paises_controller.php:23;38;23;38;23;38
+#: \controllers\paises_controller.php:23;38
+msgid "The pais has been saved"
+msgstr ""
+
+#: \controllers\paises_controller.php:26;41;26;41;26;41
+#: \controllers\paises_controller.php:26;41
+msgid "The pais could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\paises_controller.php:51;51;51
+#: \controllers\paises_controller.php:51
+msgid "Invalid id for pais"
+msgstr ""
+
+#: \controllers\paises_controller.php:55;55;55
+#: \controllers\paises_controller.php:55
+msgid "Pais deleted"
+msgstr ""
+
+#: \controllers\paises_controller.php:58;58;58
+#: \controllers\paises_controller.php:58
+msgid "Pais was not deleted"
+msgstr ""
+
+#: \controllers\proveedores_controller.php:18;41;79;102;18;41;79;102;18;41;79;102
+#: \controllers\proveedores_controller.php:18;41;79;102
+msgid "Invalid proveedor"
+msgstr ""
+
+#: \controllers\proveedores_controller.php:28;46;89;107;28;46;89;107;28;46;89;107
+#: \controllers\proveedores_controller.php:28;46;89;107
+msgid "The proveedor has been saved"
+msgstr ""
+
+#: \controllers\proveedores_controller.php:31;49;92;110;31;49;92;110;31;49;92;110
+#: \controllers\proveedores_controller.php:31;49;92;110
+msgid "The proveedor could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\proveedores_controller.php:62;123;62;123;62;123
+#: \controllers\proveedores_controller.php:62;123
+msgid "Invalid id for proveedor"
+msgstr ""
+
+#: \controllers\proveedores_controller.php:66;127;66;127;66;127
+#: \controllers\proveedores_controller.php:66;127
+msgid "Proveedor deleted"
+msgstr ""
+
+#: \controllers\proveedores_controller.php:69;130;69;130;69;130
+#: \controllers\proveedores_controller.php:69;130
+msgid "Proveedor was not deleted"
+msgstr ""
+
+#: \controllers\usuarios_controller.php:20;45;110;130;20;45;110;130;20;45;110;130
+#: \controllers\usuarios_controller.php:20;45;110;130
+msgid "Invalid usuario"
+msgstr ""
+
+#: \controllers\usuarios_controller.php:32;50;120;135;32;50;120;135;32;50;120;135
+#: \controllers\usuarios_controller.php:32;50;120;135
+msgid "The usuario has been saved"
+msgstr ""
+
+#: \controllers\usuarios_controller.php:35;53;123;138;35;53;123;138;35;53;123;138
+#: \controllers\usuarios_controller.php:35;53;123;138
+msgid "The usuario could not be saved. Please, try again."
+msgstr ""
+
+#: \controllers\usuarios_controller.php:63;148;63;148;63;148
+#: \controllers\usuarios_controller.php:63;148
+msgid "Invalid id for usuario"
+msgstr ""
+
+#: \controllers\usuarios_controller.php:67;152;67;152;67;152
+#: \controllers\usuarios_controller.php:67;152
+msgid "Usuario deleted"
+msgstr ""
+
+#: \controllers\usuarios_controller.php:70;155;70;155;70;155
+#: \controllers\usuarios_controller.php:70;155
+msgid "Usuario was not deleted"
+msgstr ""
+
+#: \views\anuncio_tipos\add.ctp:4;4;4
+#: \views\anuncio_tipos\add.ctp:4
+msgid "Add Anuncio Tipo"
+msgstr ""
+
+#: \views\anuncio_tipos\add.ctp:9;9;9
+#: \views\anuncio_tipos\edit.ctp:10;10;10
+#: \views\anuncios\add.ctp:17;17;17
+#: \views\anuncios\edit.ctp:18;18;18
+#: \views\banners\add.ctp:11;11;11
+#: \views\banners\admin_add.ctp:11;11;11
+#: \views\banners\admin_edit.ctp:12;12;12
+#: \views\banners\edit.ctp:12;12;12
+#: \views\categorias\add.ctp:11;11;11
+#: \views\categorias\admin_add.ctp:11;11;11
+#: \views\categorias\admin_edit.ctp:11;11;11
+#: \views\categorias\edit.ctp:12;12;12
+#: \views\ciudades\add.ctp:12;12;12
+#: \views\ciudades\edit.ctp:11;11;11
+#: \views\clasificados\add.ctp:28;28;28
+#: \views\clasificados\edit.ctp:29;29;29
+#: \views\cursos\add.ctp:16;16;16
+#: \views\cursos\admin_add.ctp:16;16;16
+#: \views\cursos\admin_edit.ctp:17;17;17
+#: \views\cursos\edit.ctp:17;17;17
+#: \views\estados\add.ctp:10;10;10
+#: \views\estados\edit.ctp:11;11;11
+#: \views\eventos\add.ctp:26;26;26
+#: \views\eventos\edit.ctp:27;27;27
+#: \views\paises\add.ctp:9;9;9
+#: \views\paises\edit.ctp:10;10;10
+#: \views\proveedores\add.ctp:24;24;24
+#: \views\proveedores\edit.ctp:25;25;25
+#: \views\usuarios\add.ctp:42;42;42
+#: \views\usuarios\add_old.ctp:39;39;39
+#: \views\usuarios\edit.ctp:28;28;28
+#: \views\anuncio_tipos\add.ctp:9
+#: \views\anuncio_tipos\edit.ctp:10
+#: \views\anuncios\add.ctp:17
+#: \views\anuncios\edit.ctp:18
+#: \views\banners\add.ctp:11
+#: \views\banners\admin_add.ctp:11
+#: \views\banners\admin_edit.ctp:12
+#: \views\banners\edit.ctp:12
+#: \views\categorias\add.ctp:11
+#: \views\categorias\admin_add.ctp:11
+#: \views\categorias\admin_edit.ctp:11
+#: \views\categorias\edit.ctp:12
+#: \views\ciudades\add.ctp:12
+#: \views\ciudades\edit.ctp:11
+#: \views\clasificados\add.ctp:28
+#: \views\clasificados\edit.ctp:29
+#: \views\cursos\add.ctp:16
+#: \views\cursos\admin_add.ctp:16
+#: \views\cursos\admin_edit.ctp:17
+#: \views\cursos\edit.ctp:17
+#: \views\estados\add.ctp:10
+#: \views\estados\edit.ctp:11
+#: \views\eventos\add.ctp:26
+#: \views\eventos\edit.ctp:27
+#: \views\paises\add.ctp:9
+#: \views\paises\edit.ctp:10
+#: \views\proveedores\add.ctp:24
+#: \views\proveedores\edit.ctp:25
+#: \views\usuarios\add.ctp:42
+#: \views\usuarios\add_old.ctp:39
+#: \views\usuarios\edit.ctp:28
+msgid "Submit"
+msgstr ""
+
+#: \views\anuncio_tipos\add.ctp:12;12;12
+#: \views\anuncio_tipos\edit.ctp:13;13;13
+#: \views\anuncio_tipos\index.ctp:7;43;7;43;7;43
+#: \views\anuncio_tipos\view.ctp:17;42;17;42;17;42
+#: \views\anuncios\add.ctp:20;20;20
+#: \views\anuncios\edit.ctp:21;21;21
+#: \views\anuncios\index.ctp:14;66;14;66;14;66
+#: \views\anuncios\view.ctp:57;57;57
+#: \views\banners\add.ctp:14;14;14
+#: \views\banners\admin_add.ctp:14;14;14
+#: \views\banners\admin_edit.ctp:15;15;15
+#: \views\banners\admin_index.ctp:9;47;9;47;9;47
+#: \views\banners\admin_view.ctp:27;27;27
+#: \views\banners\edit.ctp:15;15;15
+#: \views\banners\index.ctp:9;47;9;47;9;47
+#: \views\banners\view.ctp:27;27;27
+#: \views\categorias\add.ctp:14;14;14
+#: \views\categorias\admin_add.ctp:14;14;14
+#: \views\categorias\admin_edit.ctp:14;14;14
+#: \views\categorias\admin_index.ctp:8;47;8;47;8;47
+#: \views\categorias\admin_view.ctp:22;46;103;166;224;22;46;103;166;224;22;46;103;166;224
+#: \views\categorias\edit.ctp:15;15;15
+#: \views\categorias\index.ctp:8;47;8;47;8;47
+#: \views\categorias\view.ctp:61;101;156;61;101;156;61;101;156
+#: \views\ciudades\add.ctp:15;15;15
+#: \views\ciudades\edit.ctp:14;14;14
+#: \views\ciudades\index.ctp:8;47;8;47;8;47
+#: \views\ciudades\view.ctp:22;22;22
+#: \views\clasificados\add.ctp:31;31;31
+#: \views\clasificados\edit.ctp:32;32;32
+#: \views\clasificados\index.ctp:26;85;26;85;26;85
+#: \views\clasificados\view.ctp:112;112;112
+#: \views\cursos\add.ctp:19;19;19
+#: \views\cursos\admin_add.ctp:19;19;19
+#: \views\cursos\admin_edit.ctp:20;20;20
+#: \views\cursos\admin_view.ctp:52;82;52;82;52;82
+#: \views\cursos\edit.ctp:20;20;20
+#: \views\cursos\view.ctp:52;52;52
+#: \views\estados\add.ctp:13;13;13
+#: \views\estados\edit.ctp:14;14;14
+#: \views\estados\index.ctp:8;47;8;47;8;47
+#: \views\estados\view.ctp:22;42;22;42;22;42
+#: \views\eventos\add.ctp:29;29;29
+#: \views\eventos\edit.ctp:30;30;30
+#: \views\eventos\index.ctp:25;87;25;87;25;87
+#: \views\eventos\view.ctp:105;105;105
+#: \views\paises\add.ctp:12;12;12
+#: \views\paises\edit.ctp:13;13;13
+#: \views\paises\index.ctp:7;43;7;43;7;43
+#: \views\paises\view.ctp:17;35;17;35;17;35
+#: \views\proveedores\add.ctp:27;27;27
+#: \views\proveedores\edit.ctp:28;28;28
+#: \views\proveedores\index.ctp:22;77;22;77;22;77
+#: \views\proveedores\view.ctp:95;141;212;272;95;141;212;272;95;141;212;272
+#: \views\usuarios\add.ctp:45;45;45
+#: \views\usuarios\add_old.ctp:42;42;42
+#: \views\usuarios\edit.ctp:31;31;31
+#: \views\usuarios\index.ctp:25;79;25;79;25;79
+#: \views\usuarios\view.ctp:107;107;107
+#: \views\anuncio_tipos\add.ctp:12
+#: \views\anuncio_tipos\edit.ctp:13
+#: \views\anuncio_tipos\index.ctp:7;43
+#: \views\anuncio_tipos\view.ctp:17;42
+#: \views\anuncios\add.ctp:20
+#: \views\anuncios\edit.ctp:21
+#: \views\anuncios\index.ctp:14;66
+#: \views\anuncios\view.ctp:57
+#: \views\banners\add.ctp:14
+#: \views\banners\admin_add.ctp:14
+#: \views\banners\admin_edit.ctp:15
+#: \views\banners\admin_index.ctp:9;47
+#: \views\banners\admin_view.ctp:27
+#: \views\banners\edit.ctp:15
+#: \views\banners\index.ctp:9;47
+#: \views\banners\view.ctp:27
+#: \views\categorias\add.ctp:14
+#: \views\categorias\admin_add.ctp:14
+#: \views\categorias\admin_edit.ctp:14
+#: \views\categorias\admin_index.ctp:8;47
+#: \views\categorias\admin_view.ctp:22;46;103;166;224
+#: \views\categorias\edit.ctp:15
+#: \views\categorias\index.ctp:8;47
+#: \views\categorias\view.ctp:61;101;156
+#: \views\ciudades\add.ctp:15
+#: \views\ciudades\edit.ctp:14
+#: \views\ciudades\index.ctp:8;47
+#: \views\ciudades\view.ctp:22
+#: \views\clasificados\add.ctp:31
+#: \views\clasificados\edit.ctp:32
+#: \views\clasificados\index.ctp:26;85
+#: \views\clasificados\view.ctp:112
+#: \views\cursos\add.ctp:19
+#: \views\cursos\admin_add.ctp:19
+#: \views\cursos\admin_edit.ctp:20
+#: \views\cursos\admin_view.ctp:52;82
+#: \views\cursos\edit.ctp:20
+#: \views\cursos\view.ctp:52
+#: \views\estados\add.ctp:13
+#: \views\estados\edit.ctp:14
+#: \views\estados\index.ctp:8;47
+#: \views\estados\view.ctp:22;42
+#: \views\eventos\add.ctp:29
+#: \views\eventos\edit.ctp:30
+#: \views\eventos\index.ctp:25;87
+#: \views\eventos\view.ctp:105
+#: \views\paises\add.ctp:12
+#: \views\paises\edit.ctp:13
+#: \views\paises\index.ctp:7;43
+#: \views\paises\view.ctp:17;35
+#: \views\proveedores\add.ctp:27
+#: \views\proveedores\edit.ctp:28
+#: \views\proveedores\index.ctp:22;77
+#: \views\proveedores\view.ctp:95;141;212;272
+#: \views\usuarios\add.ctp:45
+#: \views\usuarios\add_old.ctp:42
+#: \views\usuarios\edit.ctp:31
+#: \views\usuarios\index.ctp:25;79
+#: \views\usuarios\view.ctp:107
+msgid "Actions"
+msgstr ""
+
+#: \views\anuncio_tipos\add.ctp:15;15;15
+#: \views\anuncio_tipos\edit.ctp:17;17;17
+#: \views\anuncio_tipos\view.ctp:21;21;21
+#: \views\anuncios\add.ctp:26;26;26
+#: \views\anuncios\edit.ctp:28;28;28
+#: \views\anuncios\index.ctp:71;71;71
+#: \views\anuncios\view.ctp:65;65;65
+#: \views\anuncio_tipos\add.ctp:15
+#: \views\anuncio_tipos\edit.ctp:17
+#: \views\anuncio_tipos\view.ctp:21
+#: \views\anuncios\add.ctp:26
+#: \views\anuncios\edit.ctp:28
+#: \views\anuncios\index.ctp:71
+#: \views\anuncios\view.ctp:65
+msgid "List Anuncio Tipos"
+msgstr ""
+
+#: \views\anuncio_tipos\add.ctp:16;16;16
+#: \views\anuncio_tipos\edit.ctp:18;18;18
+#: \views\anuncio_tipos\index.ctp:46;46;46
+#: \views\anuncio_tipos\view.ctp:23;23;23
+#: \views\anuncios\add.ctp:23;23;23
+#: \views\anuncios\edit.ctp:25;25;25
+#: \views\anuncios\view.ctp:61;61;61
+#: \views\anuncio_tipos\add.ctp:16
+#: \views\anuncio_tipos\edit.ctp:18
+#: \views\anuncio_tipos\index.ctp:46
+#: \views\anuncio_tipos\view.ctp:23
+#: \views\anuncios\add.ctp:23
+#: \views\anuncios\edit.ctp:25
+#: \views\anuncios\view.ctp:61
+msgid "List Anuncios"
+msgstr ""
+
+#: \views\anuncio_tipos\add.ctp:17;17;17
+#: \views\anuncio_tipos\edit.ctp:19;19;19
+#: \views\anuncio_tipos\index.ctp:47;47;47
+#: \views\anuncio_tipos\view.ctp:24;75;24;75;24;75
+#: \views\anuncios\index.ctp:68;68;68
+#: \views\anuncios\view.ctp:62;62;62
+#: \views\anuncio_tipos\add.ctp:17
+#: \views\anuncio_tipos\edit.ctp:19
+#: \views\anuncio_tipos\index.ctp:47
+#: \views\anuncio_tipos\view.ctp:24;75
+#: \views\anuncios\index.ctp:68
+#: \views\anuncios\view.ctp:62
+msgid "New Anuncio"
+msgstr ""
+
+#: \views\anuncio_tipos\edit.ctp:4;4;4
+#: \views\anuncio_tipos\view.ctp:19;19;19
+#: \views\anuncio_tipos\edit.ctp:4
+#: \views\anuncio_tipos\view.ctp:19
+msgid "Edit Anuncio Tipo"
+msgstr ""
+
+#: \views\anuncio_tipos\edit.ctp:16;16;16
+#: \views\anuncio_tipos\index.ctp:23;23;23
+#: \views\anuncio_tipos\view.ctp:66;66;66
+#: \views\anuncios\edit.ctp:24;24;24
+#: \views\anuncios\index.ctp:46;46;46
+#: \views\banners\admin_edit.ctp:18;18;18
+#: \views\banners\admin_index.ctp:27;27;27
+#: \views\banners\edit.ctp:18;18;18
+#: \views\banners\index.ctp:27;27;27
+#: \views\categorias\admin_edit.ctp:17;17;17
+#: \views\categorias\admin_index.ctp:27;27;27
+#: \views\categorias\admin_view.ctp:63;139;189;255;63;139;189;255;63;139;189;255
+#: \views\categorias\edit.ctp:18;18;18
+#: \views\categorias\index.ctp:27;27;27
+#: \views\categorias\view.ctp:38;84;118;191;38;84;118;191;38;84;118;191
+#: \views\ciudades\edit.ctp:17;17;17
+#: \views\ciudades\index.ctp:27;27;27
+#: \views\clasificados\edit.ctp:35;35;35
+#: \views\clasificados\index.ctp:65;65;65
+#: \views\cursos\admin_edit.ctp:23;23;23
+#: \views\cursos\admin_index.ctp:30;30;30
+#: \views\cursos\admin_view.ctp:105;105;105
+#: \views\cursos\edit.ctp:23;23;23
+#: \views\estados\edit.ctp:17;17;17
+#: \views\estados\index.ctp:27;27;27
+#: \views\estados\view.ctp:59;59;59
+#: \views\eventos\edit.ctp:33;33;33
+#: \views\eventos\index.ctp:67;67;67
+#: \views\paises\edit.ctp:16;16;16
+#: \views\paises\index.ctp:23;23;23
+#: \views\paises\view.ctp:52;52;52
+#: \views\proveedores\edit.ctp:31;31;31
+#: \views\proveedores\index.ctp:57;57;57
+#: \views\proveedores\view.ctp:176;244;294;176;244;294;176;244;294
+#: \views\usuarios\edit.ctp:34;34;34
+#: \views\usuarios\index.ctp:59;59;59
+#: \views\anuncio_tipos\edit.ctp:16
+#: \views\anuncio_tipos\index.ctp:23
+#: \views\anuncio_tipos\view.ctp:66
+#: \views\anuncios\edit.ctp:24
+#: \views\anuncios\index.ctp:46
+#: \views\banners\admin_edit.ctp:18
+#: \views\banners\admin_index.ctp:27
+#: \views\banners\edit.ctp:18
+#: \views\banners\index.ctp:27
+#: \views\categorias\admin_edit.ctp:17
+#: \views\categorias\admin_index.ctp:27
+#: \views\categorias\admin_view.ctp:63;139;189;255
+#: \views\categorias\edit.ctp:18
+#: \views\categorias\index.ctp:27
+#: \views\categorias\view.ctp:38;84;118;191
+#: \views\ciudades\edit.ctp:17
+#: \views\ciudades\index.ctp:27
+#: \views\clasificados\edit.ctp:35
+#: \views\clasificados\index.ctp:65
+#: \views\cursos\admin_edit.ctp:23
+#: \views\cursos\admin_index.ctp:30
+#: \views\cursos\admin_view.ctp:105
+#: \views\cursos\edit.ctp:23
+#: \views\estados\edit.ctp:17
+#: \views\estados\index.ctp:27
+#: \views\estados\view.ctp:59
+#: \views\eventos\edit.ctp:33
+#: \views\eventos\index.ctp:67
+#: \views\paises\edit.ctp:16
+#: \views\paises\index.ctp:23
+#: \views\paises\view.ctp:52
+#: \views\proveedores\edit.ctp:31
+#: \views\proveedores\index.ctp:57
+#: \views\proveedores\view.ctp:176;244;294
+#: \views\usuarios\edit.ctp:34
+#: \views\usuarios\index.ctp:59
+msgid "Delete"
+msgstr ""
+
+#: \views\anuncio_tipos\edit.ctp:16;16;16
+#: \views\anuncio_tipos\index.ctp:23;23;23
+#: \views\anuncio_tipos\view.ctp:20;66;20;66;20;66
+#: \views\anuncios\edit.ctp:24;24;24
+#: \views\anuncios\index.ctp:46;46;46
+#: \views\anuncios\view.ctp:60;60;60
+#: \views\banners\admin_edit.ctp:18;18;18
+#: \views\banners\admin_index.ctp:27;27;27
+#: \views\banners\admin_view.ctp:30;30;30
+#: \views\banners\edit.ctp:18;18;18
+#: \views\banners\index.ctp:27;27;27
+#: \views\banners\view.ctp:30;30;30
+#: \views\categorias\admin_edit.ctp:17;17;17
+#: \views\categorias\admin_index.ctp:27;27;27
+#: \views\categorias\admin_view.ctp:25;63;139;189;255;25;63;139;189;255;25;63;139;189;255
+#: \views\categorias\edit.ctp:18;18;18
+#: \views\categorias\index.ctp:27;27;27
+#: \views\categorias\view.ctp:38;84;118;191;38;84;118;191;38;84;118;191
+#: \views\ciudades\edit.ctp:17;17;17
+#: \views\ciudades\index.ctp:27;27;27
+#: \views\ciudades\view.ctp:25;25;25
+#: \views\clasificados\edit.ctp:35;35;35
+#: \views\clasificados\index.ctp:65;65;65
+#: \views\clasificados\view.ctp:115;115;115
+#: \views\cursos\admin_edit.ctp:23;23;23
+#: \views\cursos\admin_index.ctp:30;30;30
+#: \views\cursos\admin_view.ctp:55;105;55;105;55;105
+#: \views\cursos\edit.ctp:23;23;23
+#: \views\cursos\view.ctp:55;55;55
+#: \views\estados\edit.ctp:17;17;17
+#: \views\estados\index.ctp:27;27;27
+#: \views\estados\view.ctp:25;59;25;59;25;59
+#: \views\eventos\edit.ctp:33;33;33
+#: \views\eventos\index.ctp:67;67;67
+#: \views\eventos\view.ctp:108;108;108
+#: \views\paises\edit.ctp:16;16;16
+#: \views\paises\index.ctp:23;23;23
+#: \views\paises\view.ctp:20;52;20;52;20;52
+#: \views\proveedores\edit.ctp:31;31;31
+#: \views\proveedores\index.ctp:57;57;57
+#: \views\proveedores\view.ctp:98;176;244;294;98;176;244;294;98;176;244;294
+#: \views\usuarios\edit.ctp:34;34;34
+#: \views\usuarios\index.ctp:59;59;59
+#: \views\usuarios\view.ctp:110;110;110
+#: \views\anuncio_tipos\edit.ctp:16
+#: \views\anuncio_tipos\index.ctp:23
+#: \views\anuncio_tipos\view.ctp:20;66
+#: \views\anuncios\edit.ctp:24
+#: \views\anuncios\index.ctp:46
+#: \views\anuncios\view.ctp:60
+#: \views\banners\admin_edit.ctp:18
+#: \views\banners\admin_index.ctp:27
+#: \views\banners\admin_view.ctp:30
+#: \views\banners\edit.ctp:18
+#: \views\banners\index.ctp:27
+#: \views\banners\view.ctp:30
+#: \views\categorias\admin_edit.ctp:17
+#: \views\categorias\admin_index.ctp:27
+#: \views\categorias\admin_view.ctp:25;63;139;189;255
+#: \views\categorias\edit.ctp:18
+#: \views\categorias\index.ctp:27
+#: \views\categorias\view.ctp:38;84;118;191
+#: \views\ciudades\edit.ctp:17
+#: \views\ciudades\index.ctp:27
+#: \views\ciudades\view.ctp:25
+#: \views\clasificados\edit.ctp:35
+#: \views\clasificados\index.ctp:65
+#: \views\clasificados\view.ctp:115
+#: \views\cursos\admin_edit.ctp:23
+#: \views\cursos\admin_index.ctp:30
+#: \views\cursos\admin_view.ctp:55;105
+#: \views\cursos\edit.ctp:23
+#: \views\cursos\view.ctp:55
+#: \views\estados\edit.ctp:17
+#: \views\estados\index.ctp:27
+#: \views\estados\view.ctp:25;59
+#: \views\eventos\edit.ctp:33
+#: \views\eventos\index.ctp:67
+#: \views\eventos\view.ctp:108
+#: \views\paises\edit.ctp:16
+#: \views\paises\index.ctp:23
+#: \views\paises\view.ctp:20;52
+#: \views\proveedores\edit.ctp:31
+#: \views\proveedores\index.ctp:57
+#: \views\proveedores\view.ctp:98;176;244;294
+#: \views\usuarios\edit.ctp:34
+#: \views\usuarios\index.ctp:59
+#: \views\usuarios\view.ctp:110
+msgid "Are you sure you want to delete # %s?"
+msgstr ""
+
+#: \views\anuncio_tipos\index.ctp:2;2;2
+#: \views\anuncio_tipos\index.ctp:2
+msgid "Anuncio Tipos"
+msgstr ""
+
+#: \views\anuncio_tipos\index.ctp:21;21;21
+#: \views\anuncio_tipos\view.ctp:64;64;64
+#: \views\anuncios\index.ctp:44;44;44
+#: \views\banners\admin_index.ctp:25;25;25
+#: \views\banners\index.ctp:25;25;25
+#: \views\categorias\admin_index.ctp:25;25;25
+#: \views\categorias\admin_view.ctp:61;137;187;253;61;137;187;253;61;137;187;253
+#: \views\categorias\index.ctp:25;25;25
+#: \views\categorias\view.ctp:36;82;116;189;36;82;116;189;36;82;116;189
+#: \views\ciudades\index.ctp:25;25;25
+#: \views\clasificados\index.ctp:63;63;63
+#: \views\cursos\admin_view.ctp:103;103;103
+#: \views\estados\index.ctp:25;25;25
+#: \views\estados\view.ctp:57;57;57
+#: \views\eventos\index.ctp:65;65;65
+#: \views\paises\index.ctp:21;21;21
+#: \views\paises\view.ctp:50;50;50
+#: \views\proveedores\index.ctp:55;55;55
+#: \views\proveedores\view.ctp:174;242;292;174;242;292;174;242;292
+#: \views\usuarios\index.ctp:57;57;57
+#: \views\anuncio_tipos\index.ctp:21
+#: \views\anuncio_tipos\view.ctp:64
+#: \views\anuncios\index.ctp:44
+#: \views\banners\admin_index.ctp:25
+#: \views\banners\index.ctp:25
+#: \views\categorias\admin_index.ctp:25
+#: \views\categorias\admin_view.ctp:61;137;187;253
+#: \views\categorias\index.ctp:25
+#: \views\categorias\view.ctp:36;82;116;189
+#: \views\ciudades\index.ctp:25
+#: \views\clasificados\index.ctp:63
+#: \views\cursos\admin_view.ctp:103
+#: \views\estados\index.ctp:25
+#: \views\estados\view.ctp:57
+#: \views\eventos\index.ctp:65
+#: \views\paises\index.ctp:21
+#: \views\paises\view.ctp:50
+#: \views\proveedores\index.ctp:55
+#: \views\proveedores\view.ctp:174;242;292
+#: \views\usuarios\index.ctp:57
+msgid "View"
+msgstr ""
+
+#: \views\anuncio_tipos\index.ctp:22;22;22
+#: \views\anuncio_tipos\view.ctp:65;65;65
+#: \views\anuncios\index.ctp:45;45;45
+#: \views\banners\admin_index.ctp:26;26;26
+#: \views\banners\index.ctp:26;26;26
+#: \views\categorias\admin_index.ctp:26;26;26
+#: \views\categorias\admin_view.ctp:62;138;188;254;62;138;188;254;62;138;188;254
+#: \views\categorias\index.ctp:26;26;26
+#: \views\categorias\view.ctp:37;83;117;190;37;83;117;190;37;83;117;190
+#: \views\ciudades\index.ctp:26;26;26
+#: \views\clasificados\index.ctp:64;64;64
+#: \views\cursos\admin_index.ctp:29;29;29
+#: \views\cursos\admin_view.ctp:104;104;104
+#: \views\estados\index.ctp:26;26;26
+#: \views\estados\view.ctp:58;58;58
+#: \views\eventos\index.ctp:66;66;66
+#: \views\paises\index.ctp:22;22;22
+#: \views\paises\view.ctp:51;51;51
+#: \views\proveedores\index.ctp:56;56;56
+#: \views\proveedores\view.ctp:175;243;293;175;243;293;175;243;293
+#: \views\usuarios\index.ctp:58;58;58
+#: \views\anuncio_tipos\index.ctp:22
+#: \views\anuncio_tipos\view.ctp:65
+#: \views\anuncios\index.ctp:45
+#: \views\banners\admin_index.ctp:26
+#: \views\banners\index.ctp:26
+#: \views\categorias\admin_index.ctp:26
+#: \views\categorias\admin_view.ctp:62;138;188;254
+#: \views\categorias\index.ctp:26
+#: \views\categorias\view.ctp:37;83;117;190
+#: \views\ciudades\index.ctp:26
+#: \views\clasificados\index.ctp:64
+#: \views\cursos\admin_index.ctp:29
+#: \views\cursos\admin_view.ctp:104
+#: \views\estados\index.ctp:26
+#: \views\estados\view.ctp:58
+#: \views\eventos\index.ctp:66
+#: \views\paises\index.ctp:22
+#: \views\paises\view.ctp:51
+#: \views\proveedores\index.ctp:56
+#: \views\proveedores\view.ctp:175;243;293
+#: \views\usuarios\index.ctp:58
+msgid "Edit"
+msgstr ""
+
+#: \views\anuncio_tipos\index.ctp:31;31;31
+#: \views\anuncios\index.ctp:54;54;54
+#: \views\banners\admin_index.ctp:35;35;35
+#: \views\banners\index.ctp:35;35;35
+#: \views\categorias\admin_index.ctp:35;35;35
+#: \views\categorias\index.ctp:35;35;35
+#: \views\ciudades\index.ctp:35;35;35
+#: \views\clasificados\index.ctp:73;73;73
+#: \views\cursos\admin_index.ctp:38;38;38
+#: \views\cursos\index.ctp:34;34;34
+#: \views\estados\index.ctp:35;35;35
+#: \views\eventos\index.ctp:75;75;75
+#: \views\paises\index.ctp:31;31;31
+#: \views\proveedores\index.ctp:65;65;65
+#: \views\usuarios\index.ctp:67;67;67
+#: \views\anuncio_tipos\index.ctp:31
+#: \views\anuncios\index.ctp:54
+#: \views\banners\admin_index.ctp:35
+#: \views\banners\index.ctp:35
+#: \views\categorias\admin_index.ctp:35
+#: \views\categorias\index.ctp:35
+#: \views\ciudades\index.ctp:35
+#: \views\clasificados\index.ctp:73
+#: \views\cursos\admin_index.ctp:38
+#: \views\cursos\index.ctp:34
+#: \views\estados\index.ctp:35
+#: \views\eventos\index.ctp:75
+#: \views\paises\index.ctp:31
+#: \views\proveedores\index.ctp:65
+#: \views\usuarios\index.ctp:67
+msgid "Page %page% of %pages%, showing %current% records out of %count% total, starting on record %start%, ending on %end%"
+msgstr "Pagina %page% de %pages%, showing %current% records out of %count% total, starting on record %start%, ending on %end%"
+
+#: \views\anuncio_tipos\index.ctp:36;36;36
+#: \views\anuncios\index.ctp:59;59;59
+#: \views\banners\admin_index.ctp:40;40;40
+#: \views\banners\index.ctp:40;40;40
+#: \views\categorias\admin_index.ctp:40;40;40
+#: \views\categorias\index.ctp:40;40;40
+#: \views\ciudades\index.ctp:40;40;40
+#: \views\clasificados\index.ctp:78;78;78
+#: \views\cursos\admin_index.ctp:43;43;43
+#: \views\cursos\index.ctp:39;39;39
+#: \views\estados\index.ctp:40;40;40
+#: \views\eventos\index.ctp:80;80;80
+#: \views\paises\index.ctp:36;36;36
+#: \views\proveedores\index.ctp:70;70;70
+#: \views\usuarios\index.ctp:72;72;72
+#: \views\anuncio_tipos\index.ctp:36
+#: \views\anuncios\index.ctp:59
+#: \views\banners\admin_index.ctp:40
+#: \views\banners\index.ctp:40
+#: \views\categorias\admin_index.ctp:40
+#: \views\categorias\index.ctp:40
+#: \views\ciudades\index.ctp:40
+#: \views\clasificados\index.ctp:78
+#: \views\cursos\admin_index.ctp:43
+#: \views\cursos\index.ctp:39
+#: \views\estados\index.ctp:40
+#: \views\eventos\index.ctp:80
+#: \views\paises\index.ctp:36
+#: \views\proveedores\index.ctp:70
+#: \views\usuarios\index.ctp:72
+msgid "previous"
+msgstr ""
+
+#: \views\anuncio_tipos\index.ctp:39;39;39
+#: \views\anuncios\index.ctp:62;62;62
+#: \views\banners\admin_index.ctp:43;43;43
+#: \views\banners\index.ctp:43;43;43
+#: \views\categorias\admin_index.ctp:43;43;43
+#: \views\categorias\index.ctp:43;43;43
+#: \views\ciudades\index.ctp:43;43;43
+#: \views\clasificados\index.ctp:81;81;81
+#: \views\cursos\admin_index.ctp:46;46;46
+#: \views\cursos\index.ctp:42;42;42
+#: \views\estados\index.ctp:43;43;43
+#: \views\eventos\index.ctp:83;83;83
+#: \views\paises\index.ctp:39;39;39
+#: \views\proveedores\index.ctp:73;73;73
+#: \views\usuarios\index.ctp:75;75;75
+#: \views\anuncio_tipos\index.ctp:39
+#: \views\anuncios\index.ctp:62
+#: \views\banners\admin_index.ctp:43
+#: \views\banners\index.ctp:43
+#: \views\categorias\admin_index.ctp:43
+#: \views\categorias\index.ctp:43
+#: \views\ciudades\index.ctp:43
+#: \views\clasificados\index.ctp:81
+#: \views\cursos\admin_index.ctp:46
+#: \views\cursos\index.ctp:42
+#: \views\estados\index.ctp:43
+#: \views\eventos\index.ctp:83
+#: \views\paises\index.ctp:39
+#: \views\proveedores\index.ctp:73
+#: \views\usuarios\index.ctp:75
+msgid "next"
+msgstr ""
+
+#: \views\anuncio_tipos\index.ctp:45;45;45
+#: \views\anuncio_tipos\view.ctp:22;22;22
+#: \views\anuncios\add.ctp:27;27;27
+#: \views\anuncios\edit.ctp:29;29;29
+#: \views\anuncios\index.ctp:72;72;72
+#: \views\anuncios\view.ctp:66;66;66
+#: \views\anuncio_tipos\index.ctp:45
+#: \views\anuncio_tipos\view.ctp:22
+#: \views\anuncios\add.ctp:27
+#: \views\anuncios\edit.ctp:29
+#: \views\anuncios\index.ctp:72
+#: \views\anuncios\view.ctp:66
+msgid "New Anuncio Tipo"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:2;9;2;9;2;9
+#: \views\anuncios\view.ctp:14;14;14
+#: \views\anuncio_tipos\view.ctp:2;9
+#: \views\anuncios\view.ctp:14
+msgid "Anuncio Tipo"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:4;34;4;34;4;34
+#: \views\anuncio_tipos\view.ctp:4;34
+msgid "Anuncio Tipo Id"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:20;20;20
+#: \views\anuncio_tipos\view.ctp:20
+msgid "Delete Anuncio Tipo"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:28;28;28
+#: \views\anuncio_tipos\view.ctp:28
+msgid "Related Anuncios"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:32;32;32
+#: \views\anuncios\view.ctp:4;4;4
+#: \views\anuncio_tipos\view.ctp:32
+#: \views\anuncios\view.ctp:4
+msgid "Anuncio Id"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:33;33;33
+#: \views\categorias\admin_view.ctp:164;208;164;208;164;208
+#: \views\categorias\view.ctp:59;59;59
+#: \views\cursos\admin_view.ctp:80;80;80
+#: \views\usuarios\view.ctp:4;4;4
+#: \views\anuncio_tipos\view.ctp:33
+#: \views\categorias\admin_view.ctp:164;208
+#: \views\categorias\view.ctp:59
+#: \views\cursos\admin_view.ctp:80
+#: \views\usuarios\view.ctp:4
+msgid "Usuario Id"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:35;35;35
+#: \views\anuncios\view.ctp:19;19;19
+#: \views\categorias\admin_view.ctp:86;86;86
+#: \views\categorias\view.ctp:139;139;139
+#: \views\clasificados\view.ctp:24;24;24
+#: \views\eventos\view.ctp:17;17;17
+#: \views\proveedores\view.ctp:124;196;124;196;124;196
+#: \views\anuncio_tipos\view.ctp:35
+#: \views\anuncios\view.ctp:19
+#: \views\categorias\admin_view.ctp:86
+#: \views\categorias\view.ctp:139
+#: \views\clasificados\view.ctp:24
+#: \views\eventos\view.ctp:17
+#: \views\proveedores\view.ctp:124;196
+msgid "Titulo"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:36;36;36
+#: \views\anuncios\view.ctp:24;24;24
+#: \views\anuncio_tipos\view.ctp:36
+#: \views\anuncios\view.ctp:24
+msgid "Precio"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:37;37;37
+#: \views\anuncios\view.ctp:29;29;29
+#: \views\categorias\admin_view.ctp:87;163;219;87;163;219;87;163;219
+#: \views\categorias\view.ctp:58;140;58;140;58;140
+#: \views\clasificados\view.ctp:29;29;29
+#: \views\cursos\admin_view.ctp:34;79;34;79;34;79
+#: \views\cursos\view.ctp:34;34;34
+#: \views\eventos\view.ctp:62;62;62
+#: \views\proveedores\view.ctp:67;125;205;67;125;205;67;125;205
+#: \views\anuncio_tipos\view.ctp:37
+#: \views\anuncios\view.ctp:29
+#: \views\categorias\admin_view.ctp:87;163;219
+#: \views\categorias\view.ctp:58;140
+#: \views\clasificados\view.ctp:29
+#: \views\cursos\admin_view.ctp:34;79
+#: \views\cursos\view.ctp:34
+#: \views\eventos\view.ctp:62
+#: \views\proveedores\view.ctp:67;125;205
+msgid "Descripcion"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:38;38;38
+#: \views\anuncios\view.ctp:34;34;34
+#: \views\anuncio_tipos\view.ctp:38
+#: \views\anuncios\view.ctp:34
+msgid "Url Foto"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:39;39;39
+#: \views\anuncios\view.ctp:39;39;39
+#: \views\categorias\admin_view.ctp:100;100;100
+#: \views\categorias\view.ctp:153;153;153
+#: \views\clasificados\view.ctp:94;94;94
+#: \views\eventos\view.ctp:87;87;87
+#: \views\proveedores\view.ctp:138;210;138;210;138;210
+#: \views\usuarios\view.ctp:94;94;94
+#: \views\anuncio_tipos\view.ctp:39
+#: \views\anuncios\view.ctp:39
+#: \views\categorias\admin_view.ctp:100
+#: \views\categorias\view.ctp:153
+#: \views\clasificados\view.ctp:94
+#: \views\eventos\view.ctp:87
+#: \views\proveedores\view.ctp:138;210
+#: \views\usuarios\view.ctp:94
+msgid "Activo"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:40;40;40
+#: \views\anuncios\view.ctp:44;44;44
+#: \views\anuncio_tipos\view.ctp:40
+#: \views\anuncios\view.ctp:44
+msgid "Contacto"
+msgstr ""
+
+#: \views\anuncio_tipos\view.ctp:41;41;41
+#: \views\anuncios\view.ctp:49;49;49
+#: \views\categorias\admin_view.ctp:98;98;98
+#: \views\categorias\view.ctp:151;151;151
+#: \views\clasificados\view.ctp:84;84;84
+#: \views\proveedores\view.ctp:136;136;136
+#: \views\anuncio_tipos\view.ctp:41
+#: \views\anuncios\view.ctp:49
+#: \views\categorias\admin_view.ctp:98
+#: \views\categorias\view.ctp:151
+#: \views\clasificados\view.ctp:84
+#: \views\proveedores\view.ctp:136
+msgid "Fecha Inicio"
+msgstr ""
+
+#: \views\anuncios\add.ctp:4;4;4
+#: \views\anuncios\add.ctp:4
+msgid "Add Anuncio"
+msgstr ""
+
+#: \views\anuncios\add.ctp:24;24;24
+#: \views\anuncios\edit.ctp:26;26;26
+#: \views\anuncios\index.ctp:69;69;69
+#: \views\anuncios\view.ctp:63;63;63
+#: \views\cursos\add.ctp:27;27;27
+#: \views\cursos\admin_add.ctp:29;29;29
+#: \views\cursos\admin_edit.ctp:31;31;31
+#: \views\cursos\admin_view.ctp:64;64;64
+#: \views\cursos\edit.ctp:29;29;29
+#: \views\cursos\view.ctp:62;62;62
+#: \views\proveedores\add.ctp:31;31;31
+#: \views\proveedores\edit.ctp:33;33;33
+#: \views\proveedores\index.ctp:80;80;80
+#: \views\proveedores\view.ctp:101;101;101
+#: \views\usuarios\add.ctp:48;48;48
+#: \views\usuarios\add_old.ctp:45;45;45
+#: \views\usuarios\edit.ctp:35;35;35
+#: \views\usuarios\view.ctp:111;111;111
+#: \views\anuncios\add.ctp:24
+#: \views\anuncios\edit.ctp:26
+#: \views\anuncios\index.ctp:69
+#: \views\anuncios\view.ctp:63
+#: \views\cursos\add.ctp:27
+#: \views\cursos\admin_add.ctp:29
+#: \views\cursos\admin_edit.ctp:31
+#: \views\cursos\admin_view.ctp:64
+#: \views\cursos\edit.ctp:29
+#: \views\cursos\view.ctp:62
+#: \views\proveedores\add.ctp:31
+#: \views\proveedores\edit.ctp:33
+#: \views\proveedores\index.ctp:80
+#: \views\proveedores\view.ctp:101
+#: \views\usuarios\add.ctp:48
+#: \views\usuarios\add_old.ctp:45
+#: \views\usuarios\edit.ctp:35
+#: \views\usuarios\view.ctp:111
+msgid "List Usuarios"
+msgstr ""
+
+#: \views\anuncios\add.ctp:25;25;25
+#: \views\anuncios\edit.ctp:27;27;27
+#: \views\anuncios\index.ctp:70;70;70
+#: \views\anuncios\view.ctp:64;64;64
+#: \views\cursos\add.ctp:28;28;28
+#: \views\cursos\admin_add.ctp:30;30;30
+#: \views\cursos\admin_edit.ctp:32;32;32
+#: \views\cursos\admin_view.ctp:65;65;65
+#: \views\cursos\edit.ctp:30;30;30
+#: \views\cursos\view.ctp:63;63;63
+#: \views\proveedores\add.ctp:32;32;32
+#: \views\proveedores\edit.ctp:34;34;34
+#: \views\proveedores\index.ctp:81;81;81
+#: \views\proveedores\view.ctp:102;102;102
+#: \views\usuarios\index.ctp:81;81;81
+#: \views\usuarios\view.ctp:112;112;112
+#: \views\anuncios\add.ctp:25
+#: \views\anuncios\edit.ctp:27
+#: \views\anuncios\index.ctp:70
+#: \views\anuncios\view.ctp:64
+#: \views\cursos\add.ctp:28
+#: \views\cursos\admin_add.ctp:30
+#: \views\cursos\admin_edit.ctp:32
+#: \views\cursos\admin_view.ctp:65
+#: \views\cursos\edit.ctp:30
+#: \views\cursos\view.ctp:63
+#: \views\proveedores\add.ctp:32
+#: \views\proveedores\edit.ctp:34
+#: \views\proveedores\index.ctp:81
+#: \views\proveedores\view.ctp:102
+#: \views\usuarios\index.ctp:81
+#: \views\usuarios\view.ctp:112
+msgid "New Usuario"
+msgstr ""
+
+#: \views\anuncios\edit.ctp:4;4;4
+#: \views\anuncios\view.ctp:59;59;59
+#: \views\anuncios\edit.ctp:4
+#: \views\anuncios\view.ctp:59
+msgid "Edit Anuncio"
+msgstr ""
+
+#: \views\anuncios\index.ctp:2;2;2
+#: \views\anuncios\index.ctp:2
+msgid "Anuncios"
+msgstr ""
+
+#: \views\anuncios\view.ctp:2;2;2
+#: \views\anuncios\view.ctp:2
+msgid "Anuncio"
+msgstr ""
+
+#: \views\anuncios\view.ctp:9;9;9
+#: \views\cursos\admin_view.ctp:39;39;39
+#: \views\cursos\view.ctp:39;39;39
+#: \views\proveedores\view.ctp:12;12;12
+#: \views\usuarios\view.ctp:2;2;2
+#: \views\anuncios\view.ctp:9
+#: \views\cursos\admin_view.ctp:39
+#: \views\cursos\view.ctp:39
+#: \views\proveedores\view.ctp:12
+#: \views\usuarios\view.ctp:2
+msgid "Usuario"
+msgstr ""
+
+#: \views\anuncios\view.ctp:60;60;60
+#: \views\anuncios\view.ctp:60
+msgid "Delete Anuncio"
+msgstr ""
+
+#: \views\banners\add.ctp:4;4;4
+#: \views\banners\add.ctp:4
+msgid "Add Banner"
+msgstr ""
+
+#: \views\banners\add.ctp:17;17;17
+#: \views\banners\admin_add.ctp:17;17;17
+#: \views\banners\admin_edit.ctp:19;19;19
+#: \views\banners\admin_view.ctp:31;31;31
+#: \views\banners\edit.ctp:19;19;19
+#: \views\banners\view.ctp:31;31;31
+#: \views\banners\add.ctp:17
+#: \views\banners\admin_add.ctp:17
+#: \views\banners\admin_edit.ctp:19
+#: \views\banners\admin_view.ctp:31
+#: \views\banners\edit.ctp:19
+#: \views\banners\view.ctp:31
+msgid "List Banners"
+msgstr ""
+
+#: \views\banners\admin_add.ctp:4;4;4
+#: \views\banners\admin_add.ctp:4
+msgid "Admin Add Banner"
+msgstr ""
+
+#: \views\banners\admin_edit.ctp:4;4;4
+#: \views\banners\admin_edit.ctp:4
+msgid "Admin Edit Banner"
+msgstr ""
+
+#: \views\banners\admin_index.ctp:2;2;2
+#: \views\banners\index.ctp:2;2;2
+#: \views\banners\admin_index.ctp:2
+#: \views\banners\index.ctp:2
+msgid "Banners"
+msgstr ""
+
+#: \views\banners\admin_index.ctp:49;49;49
+#: \views\banners\admin_view.ctp:32;32;32
+#: \views\banners\index.ctp:49;49;49
+#: \views\banners\view.ctp:32;32;32
+#: \views\banners\admin_index.ctp:49
+#: \views\banners\admin_view.ctp:32
+#: \views\banners\index.ctp:49
+#: \views\banners\view.ctp:32
+msgid "New Banner"
+msgstr ""
+
+#: \views\banners\admin_view.ctp:2;2;2
+#: \views\banners\view.ctp:2;2;2
+#: \views\banners\admin_view.ctp:2
+#: \views\banners\view.ctp:2
+msgid "Banner"
+msgstr ""
+
+#: \views\banners\admin_view.ctp:4;4;4
+#: \views\banners\view.ctp:4;4;4
+#: \views\banners\admin_view.ctp:4
+#: \views\banners\view.ctp:4
+msgid "Id Banner"
+msgstr ""
+
+#: \views\banners\admin_view.ctp:9;9;9
+#: \views\banners\view.ctp:9;9;9
+#: \views\banners\admin_view.ctp:9
+#: \views\banners\view.ctp:9
+msgid "Ruta"
+msgstr ""
+
+#: \views\banners\admin_view.ctp:14;14;14
+#: \views\banners\view.ctp:14;14;14
+#: \views\banners\admin_view.ctp:14
+#: \views\banners\view.ctp:14
+msgid "Url"
+msgstr ""
+
+#: \views\banners\admin_view.ctp:19;19;19
+#: \views\banners\view.ctp:19;19;19
+#: \views\banners\admin_view.ctp:19
+#: \views\banners\view.ctp:19
+msgid "Textoalterno"
+msgstr ""
+
+#: \views\banners\admin_view.ctp:29;29;29
+#: \views\banners\edit.ctp:4;4;4
+#: \views\banners\view.ctp:29;29;29
+#: \views\banners\admin_view.ctp:29
+#: \views\banners\edit.ctp:4
+#: \views\banners\view.ctp:29
+msgid "Edit Banner"
+msgstr ""
+
+#: \views\banners\admin_view.ctp:30;30;30
+#: \views\banners\view.ctp:30;30;30
+#: \views\banners\admin_view.ctp:30
+#: \views\banners\view.ctp:30
+msgid "Delete Banner"
+msgstr ""
+
+#: \views\categorias\add.ctp:4;4;4
+#: \views\categorias\add.ctp:4
+msgid "Add Categoria"
+msgstr ""
+
+#: \views\categorias\add.ctp:17;18;17;18;17;18
+#: \views\categorias\admin_add.ctp:17;18;17;18;17;18
+#: \views\categorias\admin_edit.ctp:18;19;18;19;18;19
+#: \views\categorias\admin_index.ctp:50;50;50
+#: \views\categorias\admin_view.ctp:26;28;26;28;26;28
+#: \views\categorias\edit.ctp:19;20;19;20;19;20
+#: \views\categorias\index.ctp:50;50;50
+#: \views\clasificados\add.ctp:35;35;35
+#: \views\clasificados\edit.ctp:37;37;37
+#: \views\clasificados\index.ctp:88;88;88
+#: \views\clasificados\view.ctp:118;118;118
+#: \views\cursos\add.ctp:25;25;25
+#: \views\cursos\admin_add.ctp:27;27;27
+#: \views\cursos\admin_edit.ctp:29;29;29
+#: \views\cursos\admin_view.ctp:62;62;62
+#: \views\cursos\edit.ctp:27;27;27
+#: \views\cursos\view.ctp:60;60;60
+#: \views\eventos\add.ctp:39;39;39
+#: \views\eventos\edit.ctp:41;41;41
+#: \views\eventos\index.ctp:96;96;96
+#: \views\eventos\view.ctp:117;117;117
+#: \views\categorias\add.ctp:17;18
+#: \views\categorias\admin_add.ctp:17;18
+#: \views\categorias\admin_edit.ctp:18;19
+#: \views\categorias\admin_index.ctp:50
+#: \views\categorias\admin_view.ctp:26;28
+#: \views\categorias\edit.ctp:19;20
+#: \views\categorias\index.ctp:50
+#: \views\clasificados\add.ctp:35
+#: \views\clasificados\edit.ctp:37
+#: \views\clasificados\index.ctp:88
+#: \views\clasificados\view.ctp:118
+#: \views\cursos\add.ctp:25
+#: \views\cursos\admin_add.ctp:27
+#: \views\cursos\admin_edit.ctp:29
+#: \views\cursos\admin_view.ctp:62
+#: \views\cursos\edit.ctp:27
+#: \views\cursos\view.ctp:60
+#: \views\eventos\add.ctp:39
+#: \views\eventos\edit.ctp:41
+#: \views\eventos\index.ctp:96
+#: \views\eventos\view.ctp:117
+msgid "List Categorias"
+msgstr ""
+
+#: \views\categorias\add.ctp:19;19;19
+#: \views\categorias\admin_add.ctp:19;19;19
+#: \views\categorias\admin_edit.ctp:20;20;20
+#: \views\categorias\admin_index.ctp:49;51;49;51;49;51
+#: \views\categorias\admin_view.ctp:27;29;72;27;29;72;27;29;72
+#: \views\categorias\edit.ctp:21;21;21
+#: \views\categorias\index.ctp:49;51;49;51;49;51
+#: \views\clasificados\add.ctp:36;36;36
+#: \views\clasificados\edit.ctp:38;38;38
+#: \views\clasificados\index.ctp:89;89;89
+#: \views\clasificados\view.ctp:119;119;119
+#: \views\cursos\add.ctp:26;26;26
+#: \views\cursos\admin_add.ctp:28;28;28
+#: \views\cursos\admin_edit.ctp:30;30;30
+#: \views\cursos\admin_view.ctp:63;63;63
+#: \views\cursos\edit.ctp:28;28;28
+#: \views\cursos\view.ctp:61;61;61
+#: \views\eventos\add.ctp:40;40;40
+#: \views\eventos\edit.ctp:42;42;42
+#: \views\eventos\index.ctp:97;97;97
+#: \views\eventos\view.ctp:118;118;118
+#: \views\categorias\add.ctp:19
+#: \views\categorias\admin_add.ctp:19
+#: \views\categorias\admin_edit.ctp:20
+#: \views\categorias\admin_index.ctp:49;51
+#: \views\categorias\admin_view.ctp:27;29;72
+#: \views\categorias\edit.ctp:21
+#: \views\categorias\index.ctp:49;51
+#: \views\clasificados\add.ctp:36
+#: \views\clasificados\edit.ctp:38
+#: \views\clasificados\index.ctp:89
+#: \views\clasificados\view.ctp:119
+#: \views\cursos\add.ctp:26
+#: \views\cursos\admin_add.ctp:28
+#: \views\cursos\admin_edit.ctp:30
+#: \views\cursos\admin_view.ctp:63
+#: \views\cursos\edit.ctp:28
+#: \views\cursos\view.ctp:61
+#: \views\eventos\add.ctp:40
+#: \views\eventos\edit.ctp:42
+#: \views\eventos\index.ctp:97
+#: \views\eventos\view.ctp:118
+msgid "New Categoria"
+msgstr ""
+
+#: \views\categorias\add.ctp:20;20;20
+#: \views\categorias\admin_add.ctp:20;20;20
+#: \views\categorias\admin_edit.ctp:21;21;21
+#: \views\categorias\admin_index.ctp:52;52;52
+#: \views\categorias\admin_view.ctp:30;30;30
+#: \views\categorias\edit.ctp:22;22;22
+#: \views\categorias\index.ctp:52;52;52
+#: \views\clasificados\add.ctp:34;34;34
+#: \views\clasificados\edit.ctp:36;36;36
+#: \views\clasificados\view.ctp:116;116;116
+#: \views\proveedores\add.ctp:35;35;35
+#: \views\proveedores\edit.ctp:37;37;37
+#: \views\proveedores\index.ctp:84;84;84
+#: \views\proveedores\view.ctp:105;105;105
+#: \views\categorias\add.ctp:20
+#: \views\categorias\admin_add.ctp:20
+#: \views\categorias\admin_edit.ctp:21
+#: \views\categorias\admin_index.ctp:52
+#: \views\categorias\admin_view.ctp:30
+#: \views\categorias\edit.ctp:22
+#: \views\categorias\index.ctp:52
+#: \views\clasificados\add.ctp:34
+#: \views\clasificados\edit.ctp:36
+#: \views\clasificados\view.ctp:116
+#: \views\proveedores\add.ctp:35
+#: \views\proveedores\edit.ctp:37
+#: \views\proveedores\index.ctp:84
+#: \views\proveedores\view.ctp:105
+msgid "List Clasificados"
+msgstr ""
+
+#: \views\categorias\add.ctp:21;21;21
+#: \views\categorias\admin_add.ctp:21;21;21
+#: \views\categorias\admin_edit.ctp:22;22;22
+#: \views\categorias\admin_index.ctp:53;53;53
+#: \views\categorias\admin_view.ctp:31;148;31;148;31;148
+#: \views\categorias\edit.ctp:23;23;23
+#: \views\categorias\index.ctp:53;53;53
+#: \views\clasificados\index.ctp:87;87;87
+#: \views\clasificados\view.ctp:117;117;117
+#: \views\proveedores\add.ctp:36;36;36
+#: \views\proveedores\edit.ctp:38;38;38
+#: \views\proveedores\index.ctp:85;85;85
+#: \views\proveedores\view.ctp:106;185;106;185;106;185
+#: \views\categorias\add.ctp:21
+#: \views\categorias\admin_add.ctp:21
+#: \views\categorias\admin_edit.ctp:22
+#: \views\categorias\admin_index.ctp:53
+#: \views\categorias\admin_view.ctp:31;148
+#: \views\categorias\edit.ctp:23
+#: \views\categorias\index.ctp:53
+#: \views\clasificados\index.ctp:87
+#: \views\clasificados\view.ctp:117
+#: \views\proveedores\add.ctp:36
+#: \views\proveedores\edit.ctp:38
+#: \views\proveedores\index.ctp:85
+#: \views\proveedores\view.ctp:106;185
+msgid "New Clasificado"
+msgstr ""
+
+#: \views\categorias\add.ctp:22;22;22
+#: \views\categorias\admin_add.ctp:22;22;22
+#: \views\categorias\admin_edit.ctp:23;23;23
+#: \views\categorias\admin_index.ctp:54;54;54
+#: \views\categorias\admin_view.ctp:32;32;32
+#: \views\categorias\edit.ctp:24;24;24
+#: \views\categorias\index.ctp:54;54;54
+#: \views\cursos\add.ctp:22;22;22
+#: \views\cursos\admin_add.ctp:22;23;22;23;22;23
+#: \views\cursos\admin_edit.ctp:24;25;24;25;24;25
+#: \views\cursos\admin_view.ctp:56;58;56;58;56;58
+#: \views\cursos\edit.ctp:24;24;24
+#: \views\cursos\view.ctp:56;56;56
+#: \views\categorias\add.ctp:22
+#: \views\categorias\admin_add.ctp:22
+#: \views\categorias\admin_edit.ctp:23
+#: \views\categorias\admin_index.ctp:54
+#: \views\categorias\admin_view.ctp:32
+#: \views\categorias\edit.ctp:24
+#: \views\categorias\index.ctp:54
+#: \views\cursos\add.ctp:22
+#: \views\cursos\admin_add.ctp:22;23
+#: \views\cursos\admin_edit.ctp:24;25
+#: \views\cursos\admin_view.ctp:56;58
+#: \views\cursos\edit.ctp:24
+#: \views\cursos\view.ctp:56
+msgid "List Cursos"
+msgstr ""
+
+#: \views\categorias\add.ctp:23;23;23
+#: \views\categorias\admin_add.ctp:23;23;23
+#: \views\categorias\admin_edit.ctp:24;24;24
+#: \views\categorias\admin_index.ctp:55;55;55
+#: \views\categorias\admin_view.ctp:33;198;33;198;33;198
+#: \views\categorias\edit.ctp:25;25;25
+#: \views\categorias\index.ctp:55;55;55
+#: \views\cursos\admin_add.ctp:24;24;24
+#: \views\cursos\admin_edit.ctp:26;26;26
+#: \views\cursos\admin_index.ctp:6;6;6
+#: \views\cursos\admin_view.ctp:57;59;114;57;59;114;57;59;114
+#: \views\cursos\view.ctp:57;57;57
+#: \views\categorias\add.ctp:23
+#: \views\categorias\admin_add.ctp:23
+#: \views\categorias\admin_edit.ctp:24
+#: \views\categorias\admin_index.ctp:55
+#: \views\categorias\admin_view.ctp:33;198
+#: \views\categorias\edit.ctp:25
+#: \views\categorias\index.ctp:55
+#: \views\cursos\admin_add.ctp:24
+#: \views\cursos\admin_edit.ctp:26
+#: \views\cursos\admin_index.ctp:6
+#: \views\cursos\admin_view.ctp:57;59;114
+#: \views\cursos\view.ctp:57
+msgid "New Curso"
+msgstr ""
+
+#: \views\categorias\add.ctp:24;24;24
+#: \views\categorias\admin_add.ctp:24;24;24
+#: \views\categorias\admin_edit.ctp:25;25;25
+#: \views\categorias\admin_index.ctp:56;56;56
+#: \views\categorias\admin_view.ctp:34;34;34
+#: \views\categorias\edit.ctp:26;26;26
+#: \views\categorias\index.ctp:56;56;56
+#: \views\clasificados\add.ctp:37;37;37
+#: \views\clasificados\edit.ctp:39;39;39
+#: \views\clasificados\index.ctp:90;90;90
+#: \views\clasificados\view.ctp:120;120;120
+#: \views\cursos\add.ctp:23;23;23
+#: \views\cursos\admin_add.ctp:25;25;25
+#: \views\cursos\admin_edit.ctp:27;27;27
+#: \views\cursos\admin_view.ctp:60;60;60
+#: \views\cursos\edit.ctp:25;25;25
+#: \views\cursos\view.ctp:58;58;58
+#: \views\eventos\add.ctp:35;35;35
+#: \views\eventos\edit.ctp:37;37;37
+#: \views\eventos\index.ctp:92;92;92
+#: \views\eventos\view.ctp:113;113;113
+#: \views\proveedores\add.ctp:30;30;30
+#: \views\proveedores\edit.ctp:32;32;32
+#: \views\proveedores\view.ctp:99;99;99
+#: \views\categorias\add.ctp:24
+#: \views\categorias\admin_add.ctp:24
+#: \views\categorias\admin_edit.ctp:25
+#: \views\categorias\admin_index.ctp:56
+#: \views\categorias\admin_view.ctp:34
+#: \views\categorias\edit.ctp:26
+#: \views\categorias\index.ctp:56
+#: \views\clasificados\add.ctp:37
+#: \views\clasificados\edit.ctp:39
+#: \views\clasificados\index.ctp:90
+#: \views\clasificados\view.ctp:120
+#: \views\cursos\add.ctp:23
+#: \views\cursos\admin_add.ctp:25
+#: \views\cursos\admin_edit.ctp:27
+#: \views\cursos\admin_view.ctp:60
+#: \views\cursos\edit.ctp:25
+#: \views\cursos\view.ctp:58
+#: \views\eventos\add.ctp:35
+#: \views\eventos\edit.ctp:37
+#: \views\eventos\index.ctp:92
+#: \views\eventos\view.ctp:113
+#: \views\proveedores\add.ctp:30
+#: \views\proveedores\edit.ctp:32
+#: \views\proveedores\view.ctp:99
+msgid "List Proveedores"
+msgstr ""
+
+#: \views\categorias\add.ctp:25;25;25
+#: \views\categorias\admin_add.ctp:25;25;25
+#: \views\categorias\admin_edit.ctp:26;26;26
+#: \views\categorias\admin_index.ctp:57;57;57
+#: \views\categorias\admin_view.ctp:35;264;35;264;35;264
+#: \views\categorias\edit.ctp:27;27;27
+#: \views\categorias\index.ctp:57;57;57
+#: \views\clasificados\add.ctp:38;38;38
+#: \views\clasificados\edit.ctp:40;40;40
+#: \views\clasificados\index.ctp:91;91;91
+#: \views\clasificados\view.ctp:121;121;121
+#: \views\cursos\add.ctp:24;24;24
+#: \views\cursos\admin_add.ctp:26;26;26
+#: \views\cursos\admin_edit.ctp:28;28;28
+#: \views\cursos\admin_view.ctp:61;61;61
+#: \views\cursos\edit.ctp:26;26;26
+#: \views\cursos\view.ctp:59;59;59
+#: \views\eventos\add.ctp:36;36;36
+#: \views\eventos\edit.ctp:38;38;38
+#: \views\eventos\index.ctp:93;93;93
+#: \views\eventos\view.ctp:114;114;114
+#: \views\proveedores\index.ctp:79;79;79
+#: \views\proveedores\view.ctp:100;100;100
+#: \views\categorias\add.ctp:25
+#: \views\categorias\admin_add.ctp:25
+#: \views\categorias\admin_edit.ctp:26
+#: \views\categorias\admin_index.ctp:57
+#: \views\categorias\admin_view.ctp:35;264
+#: \views\categorias\edit.ctp:27
+#: \views\categorias\index.ctp:57
+#: \views\clasificados\add.ctp:38
+#: \views\clasificados\edit.ctp:40
+#: \views\clasificados\index.ctp:91
+#: \views\clasificados\view.ctp:121
+#: \views\cursos\add.ctp:24
+#: \views\cursos\admin_add.ctp:26
+#: \views\cursos\admin_edit.ctp:28
+#: \views\cursos\admin_view.ctp:61
+#: \views\cursos\edit.ctp:26
+#: \views\cursos\view.ctp:59
+#: \views\eventos\add.ctp:36
+#: \views\eventos\edit.ctp:38
+#: \views\eventos\index.ctp:93
+#: \views\eventos\view.ctp:114
+#: \views\proveedores\index.ctp:79
+#: \views\proveedores\view.ctp:100
+msgid "New Proveedor"
+msgstr ""
+
+#: \views\categorias\admin_add.ctp:4;4;4
+#: \views\categorias\admin_add.ctp:4
+msgid "Admin Add Categoria"
+msgstr ""
+
+#: \views\categorias\admin_edit.ctp:4;4;4
+#: \views\categorias\admin_edit.ctp:4
+msgid "Admin Edit Categoria"
+msgstr ""
+
+#: \views\categorias\admin_index.ctp:2;2;2
+#: \views\categorias\index.ctp:2;2;2
+#: \views\categorias\admin_index.ctp:2
+#: \views\categorias\index.ctp:2
+msgid "Categorias"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:2;4;9;44;2;4;9;44;2;4;9;44
+#: \views\clasificados\view.ctp:14;14;14
+#: \views\cursos\admin_view.ctp:29;29;29
+#: \views\cursos\view.ctp:29;29;29
+#: \views\eventos\view.ctp:97;97;97
+#: \views\usuarios\view.ctp:39;39;39
+#: \views\categorias\admin_view.ctp:2;4;9;44
+#: \views\clasificados\view.ctp:14
+#: \views\cursos\admin_view.ctp:29
+#: \views\cursos\view.ctp:29
+#: \views\eventos\view.ctp:97
+#: \views\usuarios\view.ctp:39
+msgid "Categoria"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:14;45;14;45;14;45
+#: \views\categorias\view.ctp:100;100;100
+#: \views\categorias\admin_view.ctp:14;45
+#: \views\categorias\view.ctp:100
+msgid "Orden"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:24;24;24
+#: \views\categorias\edit.ctp:4;4;4
+#: \views\categorias\admin_view.ctp:24
+#: \views\categorias\edit.ctp:4
+msgid "Edit Categoria"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:25;25;25
+#: \views\categorias\admin_view.ctp:25
+msgid "Delete Categoria"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:39;39;39
+#: \views\categorias\admin_view.ctp:39
+msgid "Related Categorias"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:43;84;162;43;84;162;43;84;162
+#: \views\categorias\view.ctp:57;137;57;137;57;137
+#: \views\cursos\admin_view.ctp:78;78;78
+#: \views\proveedores\view.ctp:122;122;122
+#: \views\categorias\admin_view.ctp:43;84;162
+#: \views\categorias\view.ctp:57;137
+#: \views\cursos\admin_view.ctp:78
+#: \views\proveedores\view.ctp:122
+msgid "Categoria Id"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:77;77;77
+#: \views\proveedores\view.ctp:116;116;116
+#: \views\categorias\admin_view.ctp:77
+#: \views\proveedores\view.ctp:116
+msgid "Related Clasificados"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:81;81;81
+#: \views\categorias\view.ctp:134;134;134
+#: \views\clasificados\view.ctp:4;4;4
+#: \views\proveedores\view.ctp:120;120;120
+#: \views\categorias\admin_view.ctp:81
+#: \views\categorias\view.ctp:134
+#: \views\clasificados\view.ctp:4
+#: \views\proveedores\view.ctp:120
+msgid "Clasificado Id"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:82;82;82
+#: \views\categorias\view.ctp:135;135;135
+#: \views\clasificados\view.ctp:9;9;9
+#: \views\proveedores\view.ctp:121;121;121
+#: \views\categorias\admin_view.ctp:82
+#: \views\categorias\view.ctp:135
+#: \views\clasificados\view.ctp:9
+#: \views\proveedores\view.ctp:121
+msgid "Clave Clasificado"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:83;83;83
+#: \views\categorias\view.ctp:136;136;136
+#: \views\categorias\admin_view.ctp:83
+#: \views\categorias\view.ctp:136
+msgid "Institucion Id"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:85;158;207;85;158;207;85;158;207
+#: \views\categorias\view.ctp:53;138;53;138;53;138
+#: \views\cursos\admin_view.ctp:74;74;74
+#: \views\proveedores\view.ctp:7;123;195;265;7;123;195;265;7;123;195;265
+#: \views\categorias\admin_view.ctp:85;158;207
+#: \views\categorias\view.ctp:53;138
+#: \views\cursos\admin_view.ctp:74
+#: \views\proveedores\view.ctp:7;123;195;265
+msgid "Proveedor Id"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:88;88;88
+#: \views\categorias\view.ctp:141;141;141
+#: \views\clasificados\view.ctp:34;34;34
+#: \views\proveedores\view.ctp:126;126;126
+#: \views\categorias\admin_view.ctp:88
+#: \views\categorias\view.ctp:141
+#: \views\clasificados\view.ctp:34
+#: \views\proveedores\view.ctp:126
+msgid "Costos"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:89;89;89
+#: \views\categorias\view.ctp:142;142;142
+#: \views\clasificados\view.ctp:39;39;39
+#: \views\proveedores\view.ctp:127;127;127
+#: \views\categorias\admin_view.ctp:89
+#: \views\categorias\view.ctp:142
+#: \views\clasificados\view.ctp:39
+#: \views\proveedores\view.ctp:127
+msgid "Horarios"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:90;213;90;213;90;213
+#: \views\categorias\view.ctp:143;143;143
+#: \views\clasificados\view.ctp:44;44;44
+#: \views\proveedores\view.ctp:37;128;37;128;37;128
+#: \views\usuarios\view.ctp:59;59;59
+#: \views\categorias\admin_view.ctp:90;213
+#: \views\categorias\view.ctp:143
+#: \views\clasificados\view.ctp:44
+#: \views\proveedores\view.ctp:37;128
+#: \views\usuarios\view.ctp:59
+msgid "Direccion"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:91;91;91
+#: \views\categorias\view.ctp:144;144;144
+#: \views\ciudades\view.ctp:2;9;2;9;2;9
+#: \views\clasificados\view.ctp:49;49;49
+#: \views\estados\view.ctp:40;40;40
+#: \views\eventos\view.ctp:67;67;67
+#: \views\proveedores\view.ctp:32;129;32;129;32;129
+#: \views\categorias\admin_view.ctp:91
+#: \views\categorias\view.ctp:144
+#: \views\ciudades\view.ctp:2;9
+#: \views\clasificados\view.ctp:49
+#: \views\estados\view.ctp:40
+#: \views\eventos\view.ctp:67
+#: \views\proveedores\view.ctp:32;129
+msgid "Ciudad"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:92;92;92
+#: \views\categorias\view.ctp:145;145;145
+#: \views\clasificados\view.ctp:54;54;54
+#: \views\eventos\view.ctp:72;72;72
+#: \views\proveedores\view.ctp:130;207;130;207;130;207
+#: \views\categorias\admin_view.ctp:92
+#: \views\categorias\view.ctp:145
+#: \views\clasificados\view.ctp:54
+#: \views\eventos\view.ctp:72
+#: \views\proveedores\view.ctp:130;207
+msgid "Telefonos"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:93;217;93;217;93;217
+#: \views\categorias\view.ctp:146;146;146
+#: \views\clasificados\view.ctp:59;59;59
+#: \views\proveedores\view.ctp:57;131;57;131;57;131
+#: \views\categorias\admin_view.ctp:93;217
+#: \views\categorias\view.ctp:146
+#: \views\clasificados\view.ctp:59
+#: \views\proveedores\view.ctp:57;131
+msgid "Email"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:94;94;94
+#: \views\categorias\view.ctp:147;147;147
+#: \views\clasificados\view.ctp:64;64;64
+#: \views\eventos\view.ctp:77;77;77
+#: \views\proveedores\view.ctp:132;208;132;208;132;208
+#: \views\categorias\admin_view.ctp:94
+#: \views\categorias\view.ctp:147
+#: \views\clasificados\view.ctp:64
+#: \views\eventos\view.ctp:77
+#: \views\proveedores\view.ctp:132;208
+msgid "Url Pagina"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:95;95;95
+#: \views\categorias\view.ctp:148;148;148
+#: \views\clasificados\view.ctp:69;69;69
+#: \views\proveedores\view.ctp:133;133;133
+#: \views\categorias\admin_view.ctp:95
+#: \views\categorias\view.ctp:148
+#: \views\clasificados\view.ctp:69
+#: \views\proveedores\view.ctp:133
+msgid "Sobre Institucion"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:96;96;96
+#: \views\categorias\view.ctp:149;149;149
+#: \views\clasificados\view.ctp:74;74;74
+#: \views\eventos\view.ctp:82;82;82
+#: \views\proveedores\view.ctp:134;209;134;209;134;209
+#: \views\categorias\admin_view.ctp:96
+#: \views\categorias\view.ctp:149
+#: \views\clasificados\view.ctp:74
+#: \views\eventos\view.ctp:82
+#: \views\proveedores\view.ctp:134;209
+msgid "Url Imagen"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:97;97;97
+#: \views\categorias\view.ctp:150;150;150
+#: \views\clasificados\view.ctp:79;79;79
+#: \views\proveedores\view.ctp:135;135;135
+#: \views\categorias\admin_view.ctp:97
+#: \views\categorias\view.ctp:150
+#: \views\clasificados\view.ctp:79
+#: \views\proveedores\view.ctp:135
+msgid "Id Usuario"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:99;99;99
+#: \views\categorias\view.ctp:152;152;152
+#: \views\clasificados\view.ctp:89;89;89
+#: \views\eventos\view.ctp:32;32;32
+#: \views\proveedores\view.ctp:137;199;137;199;137;199
+#: \views\categorias\admin_view.ctp:99
+#: \views\categorias\view.ctp:152
+#: \views\clasificados\view.ctp:89
+#: \views\eventos\view.ctp:32
+#: \views\proveedores\view.ctp:137;199
+msgid "Fecha Final"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:101;101;101
+#: \views\categorias\view.ctp:154;154;154
+#: \views\clasificados\view.ctp:99;99;99
+#: \views\proveedores\view.ctp:139;139;139
+#: \views\categorias\admin_view.ctp:101
+#: \views\categorias\view.ctp:154
+#: \views\clasificados\view.ctp:99
+#: \views\proveedores\view.ctp:139
+msgid "Principal"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:102;102;102
+#: \views\categorias\view.ctp:155;155;155
+#: \views\clasificados\view.ctp:104;104;104
+#: \views\proveedores\view.ctp:140;140;140
+#: \views\categorias\admin_view.ctp:102
+#: \views\categorias\view.ctp:155
+#: \views\clasificados\view.ctp:104
+#: \views\proveedores\view.ctp:140
+msgid "Visitas"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:153;153;153
+#: \views\cursos\admin_view.ctp:69;69;69
+#: \views\categorias\admin_view.ctp:153
+#: \views\cursos\admin_view.ctp:69
+msgid "Related Cursos"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:157;157;157
+#: \views\categorias\view.ctp:52;52;52
+#: \views\cursos\admin_view.ctp:73;73;73
+#: \views\cursos\view.ctp:4;4;4
+#: \views\categorias\admin_view.ctp:157
+#: \views\categorias\view.ctp:52
+#: \views\cursos\admin_view.ctp:73
+#: \views\cursos\view.ctp:4
+msgid "Curso Id"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:159;159;159
+#: \views\categorias\view.ctp:54;54;54
+#: \views\cursos\admin_view.ctp:2;4;14;75;2;4;14;75;2;4;14;75
+#: \views\cursos\view.ctp:2;14;2;14;2;14
+#: \views\categorias\admin_view.ctp:159
+#: \views\categorias\view.ctp:54
+#: \views\cursos\admin_view.ctp:2;4;14;75
+#: \views\cursos\view.ctp:2;14
+msgid "Curso"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:160;160;160
+#: \views\categorias\view.ctp:55;55;55
+#: \views\cursos\admin_view.ctp:19;76;19;76;19;76
+#: \views\cursos\view.ctp:19;19;19
+#: \views\eventos\view.ctp:42;42;42
+#: \views\proveedores\view.ctp:201;201;201
+#: \views\categorias\admin_view.ctp:160
+#: \views\categorias\view.ctp:55
+#: \views\cursos\admin_view.ctp:19;76
+#: \views\cursos\view.ctp:19
+#: \views\eventos\view.ctp:42
+#: \views\proveedores\view.ctp:201
+msgid "Lugar"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:161;161;161
+#: \views\categorias\view.ctp:56;56;56
+#: \views\cursos\admin_view.ctp:24;77;24;77;24;77
+#: \views\cursos\view.ctp:24;24;24
+#: \views\categorias\admin_view.ctp:161
+#: \views\categorias\view.ctp:56
+#: \views\cursos\admin_view.ctp:24;77
+#: \views\cursos\view.ctp:24
+msgid "Horario"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:165;165;165
+#: \views\categorias\view.ctp:60;60;60
+#: \views\cursos\admin_view.ctp:44;81;44;81;44;81
+#: \views\cursos\view.ctp:44;44;44
+#: \views\eventos\view.ctp:52;52;52
+#: \views\proveedores\view.ctp:203;203;203
+#: \views\categorias\admin_view.ctp:165
+#: \views\categorias\view.ctp:60
+#: \views\cursos\admin_view.ctp:44;81
+#: \views\cursos\view.ctp:44
+#: \views\eventos\view.ctp:52
+#: \views\proveedores\view.ctp:203
+msgid "Costo"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:203;203;203
+#: \views\categorias\admin_view.ctp:203
+msgid "Related Proveedores"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:209;209;209
+#: \views\clasificados\view.ctp:19;19;19
+#: \views\cursos\admin_view.ctp:9;9;9
+#: \views\cursos\view.ctp:9;9;9
+#: \views\eventos\view.ctp:12;12;12
+#: \views\proveedores\view.ctp:2;17;2;17;2;17
+#: \views\categorias\admin_view.ctp:209
+#: \views\clasificados\view.ctp:19
+#: \views\cursos\admin_view.ctp:9
+#: \views\cursos\view.ctp:9
+#: \views\eventos\view.ctp:12
+#: \views\proveedores\view.ctp:2;17
+msgid "Proveedor"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:210;210;210
+#: \views\proveedores\view.ctp:22;22;22
+#: \views\categorias\admin_view.ctp:210
+#: \views\proveedores\view.ctp:22
+msgid "Cargo"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:211;211;211
+#: \views\proveedores\view.ctp:27;27;27
+#: \views\categorias\admin_view.ctp:211
+#: \views\proveedores\view.ctp:27
+msgid "Codigo Postal"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:212;212;212
+#: \views\ciudades\view.ctp:4;4;4
+#: \views\estados\view.ctp:39;39;39
+#: \views\proveedores\view.ctp:206;268;206;268;206;268
+#: \views\usuarios\view.ctp:69;69;69
+#: \views\categorias\admin_view.ctp:212
+#: \views\ciudades\view.ctp:4
+#: \views\estados\view.ctp:39
+#: \views\proveedores\view.ctp:206;268
+#: \views\usuarios\view.ctp:69
+msgid "Ciudad Id"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:214;214;214
+#: \views\proveedores\view.ctp:42;42;42
+#: \views\categorias\admin_view.ctp:214
+#: \views\proveedores\view.ctp:42
+msgid "Rfc"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:215;215;215
+#: \views\proveedores\view.ctp:47;47;47
+#: \views\categorias\admin_view.ctp:215
+#: \views\proveedores\view.ctp:47
+msgid "Razon Social"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:216;216;216
+#: \views\proveedores\view.ctp:52;52;52
+#: \views\usuarios\view.ctp:74;74;74
+#: \views\categorias\admin_view.ctp:216
+#: \views\proveedores\view.ctp:52
+#: \views\usuarios\view.ctp:74
+msgid "Telefono"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:218;218;218
+#: \views\proveedores\view.ctp:62;62;62
+#: \views\categorias\admin_view.ctp:218
+#: \views\proveedores\view.ctp:62
+msgid "Pagina Web"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:220;220;220
+#: \views\proveedores\view.ctp:72;72;72
+#: \views\categorias\admin_view.ctp:220
+#: \views\proveedores\view.ctp:72
+msgid "Img Archivo"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:221;221;221
+#: \views\proveedores\view.ctp:77;77;77
+#: \views\categorias\admin_view.ctp:221
+#: \views\proveedores\view.ctp:77
+msgid "Acepto Condicion"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:222;222;222
+#: \views\proveedores\view.ctp:82;82;82
+#: \views\categorias\admin_view.ctp:222
+#: \views\proveedores\view.ctp:82
+msgid "Fecha Solicitud"
+msgstr ""
+
+#: \views\categorias\admin_view.ctp:223;223;223
+#: \views\proveedores\view.ctp:87;87;87
+#: \views\categorias\admin_view.ctp:223
+#: \views\proveedores\view.ctp:87
+msgid "Relevancia"
+msgstr ""
+
+#: \views\categorias\view.ctp:48;48;48
+#: \views\cursos\index.ctp:2;2;2
+#: \views\categorias\view.ctp:48
+#: \views\cursos\index.ctp:2
+msgid "Cursos"
+msgstr ""
+
+#: \views\categorias\view.ctp:94;94;94
+#: \views\eventos\index.ctp:2;2;2
+#: \views\categorias\view.ctp:94
+#: \views\eventos\index.ctp:2
+msgid "Eventos"
+msgstr ""
+
+#: \views\categorias\view.ctp:98;98;98
+#: \views\proveedores\view.ctp:194;194;194
+#: \views\categorias\view.ctp:98
+#: \views\proveedores\view.ctp:194
+msgid "Evento Id"
+msgstr ""
+
+#: \views\categorias\view.ctp:99;99;99
+#: \views\eventos\view.ctp:2;7;2;7;2;7
+#: \views\categorias\view.ctp:99
+#: \views\eventos\view.ctp:2;7
+msgid "Evento"
+msgstr ""
+
+#: \views\categorias\view.ctp:130;130;130
+#: \views\clasificados\index.ctp:2;2;2
+#: \views\categorias\view.ctp:130
+#: \views\clasificados\index.ctp:2
+msgid "Clasificados"
+msgstr ""
+
+#: \views\ciudades\add.ctp:4;4;4
+#: \views\ciudades\add.ctp:4
+msgid "Add Ciudad"
+msgstr ""
+
+#: \views\ciudades\add.ctp:18;18;18
+#: \views\ciudades\edit.ctp:18;18;18
+#: \views\ciudades\view.ctp:26;26;26
+#: \views\estados\add.ctp:19;19;19
+#: \views\estados\edit.ctp:21;21;21
+#: \views\estados\index.ctp:52;52;52
+#: \views\estados\view.ctp:30;30;30
+#: \views\eventos\add.ctp:37;37;37
+#: \views\eventos\edit.ctp:39;39;39
+#: \views\eventos\index.ctp:94;94;94
+#: \views\eventos\view.ctp:115;115;115
+#: \views\proveedores\add.ctp:33;33;33
+#: \views\proveedores\edit.ctp:35;35;35
+#: \views\proveedores\index.ctp:82;82;82
+#: \views\proveedores\view.ctp:103;103;103
+#: \views\ciudades\add.ctp:18
+#: \views\ciudades\edit.ctp:18
+#: \views\ciudades\view.ctp:26
+#: \views\estados\add.ctp:19
+#: \views\estados\edit.ctp:21
+#: \views\estados\index.ctp:52
+#: \views\estados\view.ctp:30
+#: \views\eventos\add.ctp:37
+#: \views\eventos\edit.ctp:39
+#: \views\eventos\index.ctp:94
+#: \views\eventos\view.ctp:115
+#: \views\proveedores\add.ctp:33
+#: \views\proveedores\edit.ctp:35
+#: \views\proveedores\index.ctp:82
+#: \views\proveedores\view.ctp:103
+msgid "List Ciudades"
+msgstr ""
+
+#: \views\ciudades\add.ctp:19;19;19
+#: \views\ciudades\edit.ctp:19;19;19
+#: \views\ciudades\index.ctp:50;50;50
+#: \views\ciudades\view.ctp:28;28;28
+#: \views\estados\add.ctp:16;16;16
+#: \views\estados\edit.ctp:18;18;18
+#: \views\estados\view.ctp:26;26;26
+#: \views\paises\add.ctp:16;16;16
+#: \views\paises\edit.ctp:18;18;18
+#: \views\paises\index.ctp:46;46;46
+#: \views\paises\view.ctp:23;23;23
+#: \views\ciudades\add.ctp:19
+#: \views\ciudades\edit.ctp:19
+#: \views\ciudades\index.ctp:50
+#: \views\ciudades\view.ctp:28
+#: \views\estados\add.ctp:16
+#: \views\estados\edit.ctp:18
+#: \views\estados\view.ctp:26
+#: \views\paises\add.ctp:16
+#: \views\paises\edit.ctp:18
+#: \views\paises\index.ctp:46
+#: \views\paises\view.ctp:23
+msgid "List Estados"
+msgstr ""
+
+#: \views\ciudades\add.ctp:20;20;20
+#: \views\ciudades\edit.ctp:20;20;20
+#: \views\ciudades\index.ctp:51;51;51
+#: \views\ciudades\view.ctp:29;29;29
+#: \views\estados\index.ctp:49;49;49
+#: \views\estados\view.ctp:27;27;27
+#: \views\paises\add.ctp:17;17;17
+#: \views\paises\edit.ctp:19;19;19
+#: \views\paises\index.ctp:47;47;47
+#: \views\paises\view.ctp:24;61;24;61;24;61
+#: \views\ciudades\add.ctp:20
+#: \views\ciudades\edit.ctp:20
+#: \views\ciudades\index.ctp:51
+#: \views\ciudades\view.ctp:29
+#: \views\estados\index.ctp:49
+#: \views\estados\view.ctp:27
+#: \views\paises\add.ctp:17
+#: \views\paises\edit.ctp:19
+#: \views\paises\index.ctp:47
+#: \views\paises\view.ctp:24;61
+msgid "New Estado"
+msgstr ""
+
+#: \views\ciudades\edit.ctp:4;4;4
+#: \views\ciudades\view.ctp:24;24;24
+#: \views\ciudades\edit.ctp:4
+#: \views\ciudades\view.ctp:24
+msgid "Edit Ciudad"
+msgstr ""
+
+#: \views\ciudades\index.ctp:2;2;2
+#: \views\ciudades\index.ctp:2
+msgid "Ciudades"
+msgstr ""
+
+#: \views\ciudades\index.ctp:49;49;49
+#: \views\ciudades\view.ctp:27;27;27
+#: \views\estados\add.ctp:20;20;20
+#: \views\estados\edit.ctp:22;22;22
+#: \views\estados\index.ctp:53;53;53
+#: \views\estados\view.ctp:31;68;31;68;31;68
+#: \views\eventos\add.ctp:38;38;38
+#: \views\eventos\edit.ctp:40;40;40
+#: \views\eventos\index.ctp:95;95;95
+#: \views\eventos\view.ctp:116;116;116
+#: \views\proveedores\add.ctp:34;34;34
+#: \views\proveedores\edit.ctp:36;36;36
+#: \views\proveedores\index.ctp:83;83;83
+#: \views\proveedores\view.ctp:104;104;104
+#: \views\ciudades\index.ctp:49
+#: \views\ciudades\view.ctp:27
+#: \views\estados\add.ctp:20
+#: \views\estados\edit.ctp:22
+#: \views\estados\index.ctp:53
+#: \views\estados\view.ctp:31;68
+#: \views\eventos\add.ctp:38
+#: \views\eventos\edit.ctp:40
+#: \views\eventos\index.ctp:95
+#: \views\eventos\view.ctp:116
+#: \views\proveedores\add.ctp:34
+#: \views\proveedores\edit.ctp:36
+#: \views\proveedores\index.ctp:83
+#: \views\proveedores\view.ctp:104
+msgid "New Ciudad"
+msgstr ""
+
+#: \views\ciudades\view.ctp:14;14;14
+#: \views\estados\view.ctp:2;9;2;9;2;9
+#: \views\paises\view.ctp:33;33;33
+#: \views\ciudades\view.ctp:14
+#: \views\estados\view.ctp:2;9
+#: \views\paises\view.ctp:33
+msgid "Estado"
+msgstr ""
+
+#: \views\ciudades\view.ctp:25;25;25
+#: \views\ciudades\view.ctp:25
+msgid "Delete Ciudad"
+msgstr ""
+
+#: \views\clasificados\add.ctp:4;4;4
+#: \views\clasificados\add.ctp:4
+msgid "Add Clasificado"
+msgstr ""
+
+#: \views\clasificados\edit.ctp:4;4;4
+#: \views\clasificados\view.ctp:114;114;114
+#: \views\clasificados\edit.ctp:4
+#: \views\clasificados\view.ctp:114
+msgid "Edit Clasificado"
+msgstr ""
+
+#: \views\clasificados\view.ctp:2;2;2
+#: \views\clasificados\view.ctp:2
+msgid "Clasificado"
+msgstr ""
+
+#: \views\clasificados\view.ctp:115;115;115
+#: \views\clasificados\view.ctp:115
+msgid "Delete Clasificado"
+msgstr ""
+
+#: \views\cursos\add.ctp:4;4;4
+#: \views\cursos\add.ctp:4
+msgid "Add Curso"
+msgstr ""
+
+#: \views\cursos\admin_add.ctp:4;4;4
+#: \views\cursos\admin_add.ctp:4
+msgid "Admin Add Curso"
+msgstr ""
+
+#: \views\cursos\admin_edit.ctp:4;4;4
+#: \views\cursos\admin_edit.ctp:4
+msgid "Admin Edit Curso"
+msgstr ""
+
+#: \views\cursos\admin_index.ctp:2;2;2
+#: \views\cursos\admin_index.ctp:2
+msgid "Admin Cursos"
+msgstr ""
+
+#: \views\cursos\admin_view.ctp:54;54;54
+#: \views\cursos\edit.ctp:4;4;4
+#: \views\cursos\view.ctp:54;54;54
+#: \views\cursos\admin_view.ctp:54
+#: \views\cursos\edit.ctp:4
+#: \views\cursos\view.ctp:54
+msgid "Edit Curso"
+msgstr ""
+
+#: \views\cursos\admin_view.ctp:55;55;55
+#: \views\cursos\view.ctp:55;55;55
+#: \views\cursos\admin_view.ctp:55
+#: \views\cursos\view.ctp:55
+msgid "Delete Curso"
+msgstr ""
+
+#: \views\cursos\index.ctp:27;27;27
+#: \views\cursos\index.ctp:27
+msgid "More"
+msgstr ""
+
+#: \views\estados\add.ctp:4;4;4
+#: \views\estados\add.ctp:4
+msgid "Add Estado"
+msgstr ""
+
+#: \views\estados\add.ctp:17;17;17
+#: \views\estados\edit.ctp:19;19;19
+#: \views\estados\index.ctp:50;50;50
+#: \views\estados\view.ctp:28;28;28
+#: \views\paises\add.ctp:15;15;15
+#: \views\paises\edit.ctp:17;17;17
+#: \views\paises\view.ctp:21;21;21
+#: \views\estados\add.ctp:17
+#: \views\estados\edit.ctp:19
+#: \views\estados\index.ctp:50
+#: \views\estados\view.ctp:28
+#: \views\paises\add.ctp:15
+#: \views\paises\edit.ctp:17
+#: \views\paises\view.ctp:21
+msgid "List Paises"
+msgstr ""
+
+#: \views\estados\add.ctp:18;18;18
+#: \views\estados\edit.ctp:20;20;20
+#: \views\estados\index.ctp:51;51;51
+#: \views\estados\view.ctp:29;29;29
+#: \views\paises\index.ctp:45;45;45
+#: \views\paises\view.ctp:22;22;22
+#: \views\estados\add.ctp:18
+#: \views\estados\edit.ctp:20
+#: \views\estados\index.ctp:51
+#: \views\estados\view.ctp:29
+#: \views\paises\index.ctp:45
+#: \views\paises\view.ctp:22
+msgid "New Pais"
+msgstr ""
+
+#: \views\estados\edit.ctp:4;4;4
+#: \views\estados\view.ctp:24;24;24
+#: \views\estados\edit.ctp:4
+#: \views\estados\view.ctp:24
+msgid "Edit Estado"
+msgstr ""
+
+#: \views\estados\index.ctp:2;2;2
+#: \views\estados\index.ctp:2
+msgid "Estados"
+msgstr ""
+
+#: \views\estados\view.ctp:4;41;4;41;4;41
+#: \views\paises\view.ctp:32;32;32
+#: \views\estados\view.ctp:4;41
+#: \views\paises\view.ctp:32
+msgid "Estado Id"
+msgstr ""
+
+#: \views\estados\view.ctp:14;14;14
+#: \views\paises\view.ctp:2;9;2;9;2;9
+#: \views\estados\view.ctp:14
+#: \views\paises\view.ctp:2;9
+msgid "Pais"
+msgstr ""
+
+#: \views\estados\view.ctp:25;25;25
+#: \views\estados\view.ctp:25
+msgid "Delete Estado"
+msgstr ""
+
+#: \views\estados\view.ctp:35;35;35
+#: \views\estados\view.ctp:35
+msgid "Related Ciudades"
+msgstr ""
+
+#: \views\eventos\add.ctp:4;4;4
+#: \views\eventos\add.ctp:4
+msgid "Add Evento"
+msgstr ""
+
+#: \views\eventos\add.ctp:32;33;32;33;32;33
+#: \views\eventos\edit.ctp:34;35;34;35;34;35
+#: \views\eventos\index.ctp:90;90;90
+#: \views\eventos\view.ctp:109;111;109;111;109;111
+#: \views\proveedores\add.ctp:37;37;37
+#: \views\proveedores\edit.ctp:39;39;39
+#: \views\proveedores\index.ctp:86;86;86
+#: \views\proveedores\view.ctp:107;107;107
+#: \views\eventos\add.ctp:32;33
+#: \views\eventos\edit.ctp:34;35
+#: \views\eventos\index.ctp:90
+#: \views\eventos\view.ctp:109;111
+#: \views\proveedores\add.ctp:37
+#: \views\proveedores\edit.ctp:39
+#: \views\proveedores\index.ctp:86
+#: \views\proveedores\view.ctp:107
+msgid "List Eventos"
+msgstr ""
+
+#: \views\eventos\add.ctp:34;34;34
+#: \views\eventos\edit.ctp:36;36;36
+#: \views\eventos\index.ctp:89;91;89;91;89;91
+#: \views\eventos\view.ctp:110;112;126;110;112;126;110;112;126
+#: \views\proveedores\add.ctp:38;38;38
+#: \views\proveedores\edit.ctp:40;40;40
+#: \views\proveedores\index.ctp:87;87;87
+#: \views\proveedores\view.ctp:108;254;108;254;108;254
+#: \views\eventos\add.ctp:34
+#: \views\eventos\edit.ctp:36
+#: \views\eventos\index.ctp:89;91
+#: \views\eventos\view.ctp:110;112;126
+#: \views\proveedores\add.ctp:38
+#: \views\proveedores\edit.ctp:40
+#: \views\proveedores\index.ctp:87
+#: \views\proveedores\view.ctp:108;254
+msgid "New Evento"
+msgstr ""
+
+#: \views\eventos\edit.ctp:4;4;4
+#: \views\eventos\view.ctp:107;107;107
+#: \views\eventos\edit.ctp:4
+#: \views\eventos\view.ctp:107
+msgid "Edit Evento"
+msgstr ""
+
+#: \views\eventos\view.ctp:22;22;22
+#: \views\proveedores\view.ctp:197;267;197;267;197;267
+#: \views\eventos\view.ctp:22
+#: \views\proveedores\view.ctp:197;267
+msgid "Fecha"
+msgstr ""
+
+#: \views\eventos\view.ctp:27;27;27
+#: \views\proveedores\view.ctp:198;198;198
+#: \views\eventos\view.ctp:27
+#: \views\proveedores\view.ctp:198
+msgid "Hora"
+msgstr ""
+
+#: \views\eventos\view.ctp:37;37;37
+#: \views\proveedores\view.ctp:200;200;200
+#: \views\eventos\view.ctp:37
+#: \views\proveedores\view.ctp:200
+msgid "Hora Final"
+msgstr ""
+
+#: \views\eventos\view.ctp:47;47;47
+#: \views\proveedores\view.ctp:202;202;202
+#: \views\eventos\view.ctp:47
+#: \views\proveedores\view.ctp:202
+msgid "Admision"
+msgstr ""
+
+#: \views\eventos\view.ctp:57;57;57
+#: \views\proveedores\view.ctp:204;204;204
+#: \views\eventos\view.ctp:57
+#: \views\proveedores\view.ctp:204
+msgid "Clasificacion"
+msgstr ""
+
+#: \views\eventos\view.ctp:92;92;92
+#: \views\proveedores\view.ctp:211;211;211
+#: \views\eventos\view.ctp:92
+#: \views\proveedores\view.ctp:211
+msgid "Fecha Publicado"
+msgstr ""
+
+#: \views\eventos\view.ctp:108;108;108
+#: \views\eventos\view.ctp:108
+msgid "Delete Evento"
+msgstr ""
+
+#: \views\layouts\default_jquery.ctp:25;25;25
+#: \views\layouts\default_prototype.ctp:25;25;25
+#: \views\layouts\default_jquery.ctp:25
+#: \views\layouts\default_prototype.ctp:25
+msgid "CakePHP: the rapid development php framework:"
+msgstr ""
+
+#: \views\layouts\default_jquery.ctp:41;52;41;52;41;52
+#: \views\layouts\default_prototype.ctp:40;51;40;51;40;51
+#: \views\layouts\default_jquery.ctp:41;52
+#: \views\layouts\default_prototype.ctp:40;51
+msgid "CakePHP: the rapid development php framework"
+msgstr ""
+
+#: \views\pages\home.ctp:12;12;12
+#: \views\pages\home.ctp:12
+msgid "Your tmp directory is writable."
+msgstr ""
+
+#: \views\pages\home.ctp:16;16;16
+#: \views\pages\home.ctp:16
+msgid "Your tmp directory is NOT writable."
+msgstr ""
+
+#: \views\pages\home.ctp:26;26;26
+#: \views\pages\home.ctp:26
+msgid "The %s is being used for caching. To change the config edit APP/config/core.php "
+msgstr ""
+
+#: \views\pages\home.ctp:30;30;30
+#: \views\pages\home.ctp:30
+msgid "Your cache is NOT working. Please check the settings in APP/config/core.php"
+msgstr ""
+
+#: \views\pages\home.ctp:40;40;40
+#: \views\pages\home.ctp:40
+msgid "Your database configuration file is present."
+msgstr ""
+
+#: \views\pages\home.ctp:45;45;45
+#: \views\pages\home.ctp:45
+msgid "Your database configuration file is NOT present."
+msgstr ""
+
+#: \views\pages\home.ctp:47;47;47
+#: \views\pages\home.ctp:47
+msgid "Rename config/database.php.default to config/database.php"
+msgstr ""
+
+#: \views\pages\home.ctp:64;64;64
+#: \views\pages\home.ctp:64
+msgid "Cake is able to connect to the database."
+msgstr ""
+
+#: \views\pages\home.ctp:68;68;68
+#: \views\pages\home.ctp:68
+msgid "Cake is NOT able to connect to the database."
+msgstr ""
+
+#: \views\pages\home.ctp:74;74;74
+#: \views\pages\home.ctp:74
+msgid "Editing this Page"
+msgstr ""
+
+#: \views\pages\home.ctp:77;77;77
+#: \views\pages\home.ctp:77
+msgid ""
+"To change the content of this page, edit: %s\n"
+"\t\tTo change its layout, edit: %s\n"
+"\t\tYou can also add some CSS styles for your pages at: %s"
+msgstr ""
+
+#: \views\paises\add.ctp:4;4;4
+#: \views\paises\add.ctp:4
+msgid "Add Pais"
+msgstr ""
+
+#: \views\paises\edit.ctp:4;4;4
+#: \views\paises\view.ctp:19;19;19
+#: \views\paises\edit.ctp:4
+#: \views\paises\view.ctp:19
+msgid "Edit Pais"
+msgstr ""
+
+#: \views\paises\index.ctp:2;2;2
+#: \views\paises\index.ctp:2
+msgid "Paises"
+msgstr ""
+
+#: \views\paises\view.ctp:4;34;4;34;4;34
+#: \views\paises\view.ctp:4;34
+msgid "Pais Id"
+msgstr ""
+
+#: \views\paises\view.ctp:20;20;20
+#: \views\paises\view.ctp:20
+msgid "Delete Pais"
+msgstr ""
+
+#: \views\paises\view.ctp:28;28;28
+#: \views\paises\view.ctp:28
+msgid "Related Estados"
+msgstr ""
+
+#: \views\proveedores\add.ctp:4;4;4
+#: \views\proveedores\add.ctp:4
+msgid "Add Proveedor"
+msgstr ""
+
+#: \views\proveedores\add.ctp:39;39;39
+#: \views\proveedores\edit.ctp:41;41;41
+#: \views\proveedores\index.ctp:88;88;88
+#: \views\proveedores\view.ctp:109;109;109
+#: \views\proveedores\add.ctp:39
+#: \views\proveedores\edit.ctp:41
+#: \views\proveedores\index.ctp:88
+#: \views\proveedores\view.ctp:109
+msgid "List Proveedor Categorias"
+msgstr ""
+
+#: \views\proveedores\add.ctp:40;40;40
+#: \views\proveedores\edit.ctp:42;42;42
+#: \views\proveedores\index.ctp:89;89;89
+#: \views\proveedores\view.ctp:110;110;110
+#: \views\proveedores\add.ctp:40
+#: \views\proveedores\edit.ctp:42
+#: \views\proveedores\index.ctp:89
+#: \views\proveedores\view.ctp:110
+msgid "New Proveedor Categoria"
+msgstr ""
+
+#: \views\proveedores\add.ctp:41;41;41
+#: \views\proveedores\edit.ctp:43;43;43
+#: \views\proveedores\index.ctp:90;90;90
+#: \views\proveedores\view.ctp:111;111;111
+#: \views\proveedores\add.ctp:41
+#: \views\proveedores\edit.ctp:43
+#: \views\proveedores\index.ctp:90
+#: \views\proveedores\view.ctp:111
+msgid "List Trabajos"
+msgstr ""
+
+#: \views\proveedores\add.ctp:42;42;42
+#: \views\proveedores\edit.ctp:44;44;44
+#: \views\proveedores\index.ctp:91;91;91
+#: \views\proveedores\view.ctp:112;304;112;304;112;304
+#: \views\proveedores\add.ctp:42
+#: \views\proveedores\edit.ctp:44
+#: \views\proveedores\index.ctp:91
+#: \views\proveedores\view.ctp:112;304
+msgid "New Trabajo"
+msgstr ""
+
+#: \views\proveedores\edit.ctp:4;4;4
+#: \views\proveedores\view.ctp:97;97;97
+#: \views\proveedores\edit.ctp:4
+#: \views\proveedores\view.ctp:97
+msgid "Edit Proveedor"
+msgstr ""
+
+#: \views\proveedores\index.ctp:2;2;2
+#: \views\proveedores\index.ctp:2
+msgid "Proveedores"
+msgstr ""
+
+#: \views\proveedores\view.ctp:98;98;98
+#: \views\proveedores\view.ctp:98
+msgid "Delete Proveedor"
+msgstr ""
+
+#: \views\proveedores\view.ctp:190;190;190
+#: \views\proveedores\view.ctp:190
+msgid "Related Eventos"
+msgstr ""
+
+#: \views\proveedores\view.ctp:260;260;260
+#: \views\proveedores\view.ctp:260
+msgid "Related Trabajos"
+msgstr ""
+
+#: \views\proveedores\view.ctp:264;264;264
+#: \views\proveedores\view.ctp:264
+msgid "Trabajo Id"
+msgstr ""
+
+#: \views\proveedores\view.ctp:266;266;266
+#: \views\usuarios\view.ctp:54;54;54
+#: \views\proveedores\view.ctp:266
+#: \views\usuarios\view.ctp:54
+msgid "Puesto"
+msgstr ""
+
+#: \views\proveedores\view.ctp:269;269;269
+#: \views\proveedores\view.ctp:269
+msgid "Inicio"
+msgstr ""
+
+#: \views\proveedores\view.ctp:270;270;270
+#: \views\proveedores\view.ctp:270
+msgid "Duracion"
+msgstr ""
+
+#: \views\proveedores\view.ctp:271;271;271
+#: \views\proveedores\view.ctp:271
+msgid "Caracteristicas"
+msgstr ""
+
+#: \views\usuarios\add.ctp:4;4;4
+#: \views\usuarios\add_old.ctp:4;4;4
+#: \views\usuarios\add.ctp:4
+#: \views\usuarios\add_old.ctp:4
+msgid "Add Usuario"
+msgstr ""
+
+#: \views\usuarios\edit.ctp:4;4;4
+#: \views\usuarios\view.ctp:109;109;109
+#: \views\usuarios\edit.ctp:4
+#: \views\usuarios\view.ctp:109
+msgid "Edit Usuario"
+msgstr ""
+
+#: \views\usuarios\index.ctp:2;2;2
+#: \views\usuarios\index.ctp:2
+msgid "Usuarios"
+msgstr ""
+
+#: \views\usuarios\view.ctp:9;9;9
+#: \views\usuarios\view.ctp:9
+msgid "Correo Electronico"
+msgstr ""
+
+#: \views\usuarios\view.ctp:14;14;14
+#: \views\usuarios\view.ctp:14
+msgid "Clave"
+msgstr ""
+
+#: \views\usuarios\view.ctp:19;19;19
+#: \views\usuarios\view.ctp:19
+msgid "Nombre"
+msgstr ""
+
+#: \views\usuarios\view.ctp:24;24;24
+#: \views\usuarios\view.ctp:24
+msgid "Apellido Paterno"
+msgstr ""
+
+#: \views\usuarios\view.ctp:29;29;29
+#: \views\usuarios\view.ctp:29
+msgid "Apelido Materno"
+msgstr ""
+
+#: \views\usuarios\view.ctp:34;34;34
+#: \views\usuarios\view.ctp:34
+msgid "Nivel Estudios"
+msgstr ""
+
+#: \views\usuarios\view.ctp:44;44;44
+#: \views\usuarios\view.ctp:44
+msgid "Empresa"
+msgstr ""
+
+#: \views\usuarios\view.ctp:49;49;49
+#: \views\usuarios\view.ctp:49
+msgid "Giro"
+msgstr ""
+
+#: \views\usuarios\view.ctp:64;64;64
+#: \views\usuarios\view.ctp:64
+msgid "Colonia"
+msgstr ""
+
+#: \views\usuarios\view.ctp:79;79;79
+#: \views\usuarios\view.ctp:79
+msgid "Celular"
+msgstr ""
+
+#: \views\usuarios\view.ctp:84;84;84
+#: \views\usuarios\view.ctp:84
+msgid "Nextel"
+msgstr ""
+
+#: \views\usuarios\view.ctp:89;89;89
+#: \views\usuarios\view.ctp:89
+msgid "Tipo"
+msgstr ""
+
+#: \views\usuarios\view.ctp:99;99;99
+#: \views\usuarios\view.ctp:99
+msgid "Acepto Condiciones"
+msgstr ""
+
+#: \views\usuarios\view.ctp:110;110;110
+#: \views\usuarios\view.ctp:110
+msgid "Delete Usuario"
+msgstr ""
+
+#: \webroot\test.php:88;88;88
+#: \webroot\test.php:88
+msgid "Debug setting does not allow access to this url."
+msgstr ""
+

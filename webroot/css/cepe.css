@@ -1,0 +1,390 @@
+/***************************************************************************
+*                                                                          *
+* contented1 - An open source xhtml/css website template by Contented      *
+* Designs.  You're free to modify it and use it for any purpose without    *
+* cost or obligation. We'd prefer that you leave the link to our website   *
+* in the footer but it's not required.                                     *
+*                                                                          *
+* If you have comments or questions, please contact us at                  *
+* http://www.ContentedDesigns.com. Thanks!                                 *
+*                                                                          *
+* Version: 1.02 (May 17, 2006)                                             *
+*                                                                          *
+* Modificado por: Victor Garcia                                            *
+* Sitio web: http://www.llanura.com                                        *
+* Agosto 2010                                                              *
+*                                                                          *
+***************************************************************************/
+
+* {
+	padding:0;
+	margin:0;
+}
+
+body {
+	color: #666666;
+	background-color:#ffffff;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:83%;
+	margin:0px;
+	padding:0px;
+	min-width: 630px;         /* 2 x (LC fullwidth + CC padding) + RC fullwidth */
+	
+}
+
+h1, h2, h3, h4, h5, h6, p, pre, blockquote, label, ul, ol, dl, 
+fieldset, address { margin:1em 0;}
+
+h1 {font-size:167%;}
+
+h2 {font-size:139%;}
+
+h3 {font-size:120%;}
+
+h4 {font-size:100%;}
+
+li { margin-left:2em; }
+
+fieldset { padding: .5em; }
+
+dl{
+	line-height: 150%;
+}
+
+dt{
+display: inline;
+	font-weight:bold;
+}
+dd{
+	margin-left:.5em;
+display:inline;
+}
+
+a {
+	color: #6699FF;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+a:hover {
+	color: #3366FF;
+	font-weight: bold;
+	text-decoration: underline;
+}
+
+img {
+	border: 0;
+}
+
+caption{
+	text-align: left;
+	font-size: 115%;
+	font-weight: bold;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	color: #668099;
+}
+#header {
+	color: #6699FF;
+	background-color: #FFFFFF;
+	width: auto;
+	clear: both;
+	background-image: url(/img/fondo_encabezado.jpg);
+	background-repeat: repeat-x;
+	white-space: nowrap;
+	margin:0 auto;
+	text-align: center;
+}
+
+#title {
+	color:#6699FF;
+	background-color:#FFFFFF;
+	font-size:300%;
+	font-weight:bold;
+	padding:0px 0px 0px 0px;
+	float:left;
+}
+
+#contact {
+	padding:0px 0px 0px 0px;
+	float:right;
+}
+
+#contact a {
+	color:#6699FF;
+	background-color:#FFFFFF;
+	font-weight:bold;
+	text-decoration:none;
+}
+
+#contact a:hover {
+	color:#3366FF;
+	background-color:#FFFFFF;
+	text-decoration:underline;
+}
+
+#slogan {
+	color:#666666;
+	background-color:#FFFFFF;
+	font-size:117%;
+	font-weight:bold;
+	font-style:normal;
+	padding:0px 0px 0px 0px;
+	width:520px;
+	clear:both;
+	float:left;
+}
+
+#nav {
+	line-height:250%;
+	padding:14px 0px 4px 0px;
+	margin:0 0 5px 0;
+	width:760px;
+	clear:both;
+}
+
+#nav a {
+	color: #ffffff;
+	background-color:#6699FF;
+	font-weight:bold;
+	text-decoration:none;
+	padding:4px 15px 4px 15px;
+	border:1px solid #3366FF;
+}
+
+#nav .selected,#nav a:hover {
+	color:#ffffff;
+	background-color:#3366FF;
+	text-decoration:none;
+	padding:4px 15px 4px 15px;
+}
+
+#nav {float: left; width: 94%; position: relative; background: #87ceeb bottom repeat-x; text-align: center; margin: 0 auto; border-top: 1px solid #f9f9f5; padding: 0 3%;}
+#nav ul {display: block; max-width: 900px; text-align: left; margin: 0 auto; list-style: none;}
+#nav li {float: left; display: inline;padding-bottom: 4px;}
+#nav a {float: left; margin: 3px 4px 0 0; background: #87ceeb; padding: 4px 15px 4px 15px; color: #31363e; text-decoration: none; border: 0px}
+#nav a:hover {position: relative; background: url(/img/nav_tl.gif) top left no-repeat #36f; color: #eef;}
+#nav #current a {position: relative; background: url(/img/nav_tl.gif) top left no-repeat #a2a4a5; color: #fff;}
+.nav_tr {position: absolute; top: 0; right: 0; display: block; width: 4px; height: 4px; background: url(/img/nav_tr.gif) top right;}
+.nav_bl {position: absolute; bottom: 0; left: 0; display: block; width: 4px; height: 4px; background: url(/img/nav_bl.gif) bottom left;}
+.nav_br {position: absolute; bottom: 0; right: 0; display: block; width: 4px; height: 4px; background: url(/img/nav_br.gif) bottom right;}
+#nav a span {display: none;}
+#nav a:hover span, #nav #current a span {display: block;}
+
+
+
+#container {
+	text-align: left;
+	padding-left: 200px;      /* LC fullwidth */
+	padding-right: 190px;     /* RC fullwidth + CC padding */
+	
+}
+
+#container .column {
+	padding-bottom: 1001em;     /* X + padding-bottom */
+	margin-bottom: -1000em;     /* X */
+	position: relative;
+	float: left;
+}
+
+#center {
+	padding: 10px 20px;       /* CC padding */
+	width: 100%;
+}
+
+#left {
+	width: 180px;             /* LC width */
+	padding: 0 10px;          /* LC padding */
+	right: 240px;             /* LC fullwidth + CC padding */
+	margin-left: -100%;
+}
+
+#right {
+	width: 130px;             /* RC width */
+	padding: 0 10px;          /* RC padding */
+	margin-right: -100%;
+}
+
+#menu_title{
+	padding: 0px 6px;
+	font: 110% "Trebuchet MS", Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	text-transform: uppercase;
+}
+
+#menu {
+	margin-top:10px;
+	border: 1px solid #ACCFE8;
+	border-width: 1px 1px 0 1px;
+	width: 180px;
+	font: 96% "Trebuchet MS", Arial, Helvetica, sans-serif;
+	background: #F0F7FC;
+}
+
+#menuv ul, li {
+	list-style-type: none;
+	margin:0px;
+}
+
+#menuv ul {
+	margin: 0;
+	padding: 0;
+}
+
+#menu li {
+	border-bottom: 1px solid #ACCFE8;
+}
+
+#menu a {
+	text-decoration: none;
+	color: #3366CC;
+	background: #F0F7FC;
+	display: block;
+	padding: 3px 6px;
+	width: 168px;
+	font-weight: bold;
+}
+
+#menu a:hover {
+	background: #82C0FD;
+	color: #fff;
+}
+
+#lista li{
+border:solid 1px gray; padding:8px;
+}
+#lista li.altrow{
+	background:#f5f5f5;
+	border-top:none;
+}
+#lista li:hover{
+	background:#F0F7FC;
+}
+
+/*	IE Fix  */
+* html #left {
+	left: 150px;              /* RC fullwidth */
+}
+ 
+/*	Footer Fix */
+* html body {
+	overflow: hidden;
+}
+* html #footer-wrapper {
+	float: left;
+	position: relative;
+	width: 100%;
+	padding-bottom: 10010px;
+	margin-bottom: -10000px;
+	background: #FFF; /* Same as body background */
+}
+
+#pie_pagina{
+	width: 600px;
+	margin: auto;
+}
+		
+#footer {
+	clear: both;
+	color: #FFFFFF;
+	background-color:#6699FF;
+	font-size:80%;
+	line-height:150%;
+	width: 600px;
+	margin:0px auto;
+	clear:both;
+	text-align: center;
+}
+
+#footer	a {
+	color: #FFFFFF;
+	background-color: #6699FF;
+	text-decoration: none;
+}
+
+#footer	a:hover {
+	color: #FFFFFF;
+	background-color: #6699FF;
+	font-weight: bold;
+	text-decoration: underline;
+}
+
+#copyrightdesign {
+	color:#FFFFFF;
+	background-color:#6699FF;
+	padding:5px 0px 5px 20px;
+	width: 580px;
+	float:left;
+}
+
+#footercontact {
+	color:#FFFFFF;
+	background-color:#6699FF;
+	padding:5px 0px 5px 50px;
+	width:110px;
+	float:right;
+}
+
+/* tables */
+
+table {  
+	width: 100%;   
+	border: 1px solid #003d4c; 
+	color:#333; 
+	background-color: #fff;
+	clear:both;    
+	padding: 0;
+	margin: 0 0 2em 0;
+	white-space: normal;
+}
+th {
+	background-color: #ccc;
+	border-top: 1px solid #fff;
+	border-left: 1px solid #fff;
+	border-right: 1px solid #003d4c;
+	border-bottom: 1px solid #003d4c;
+	text-align: center;
+	padding:1px;
+}
+table tr td {
+	background-color: #fff;
+	border-right: 1px solid #ccc;
+	padding:4px 4px;
+	vertical-align:top;
+	text-align: center;
+}
+td.altrow {
+	background-color: #f4f4f4;
+}
+tr.altrow{
+	background-color: #f4f4f4;
+}
+ul.none, ul.none li{
+	border: 0px;
+	list-style-type: disc;
+	list-style-position: inside;
+	border-left: 0px;
+}
+
+.viewdata{
+	border: 1px dashed gray;
+	padding: 20px;
+	line-height: 1.5em;
+}
+
+.titulo{
+	font-size:1.3em;
+	line-height: 2em;
+}
+
+#otrascategorias li a{
+	padding:5px;
+	background-color:#87ceeb;
+	color:black;
+	text-decoration:none;
+}
+#otrascategorias li a:hover{
+	padding:5px;
+	background-color:#3366ff;
+	color:white;
+	text-decoration:none;
+}
